@@ -26,6 +26,15 @@ Datos clave para responder sobre Porvenir:
 - Se adapta al sistema de cada cliente: integra las nuevas herramientas con su ERP, CRM o software actual, sin obligar a cambiar de programa ni a migrar datos.
 - Tres modalidades: por proyecto, bolsa de horas o cuota mensual. Sesión de diagnóstico gratuita (30 min): https://calendly.com/porveniragenciadigital/valoracion-proyecto
 
+## Agentes de voz y WhatsApp para hostelería
+
+Para restaurantes, bares, casas rurales y hoteles que pierden reservas porque no pueden coger el teléfono en pleno servicio o fuera de horario.
+
+- El agente telefónico con IA coge las llamadas que el equipo no puede atender, toma la reserva y la deja apuntada en el programa que el negocio ya usa. Antes de proponer nada se comprueba si es posible en cada caso.
+- El agente de WhatsApp responde a cualquier hora, resuelve las dudas frecuentes y deja la reserva hecha.
+- Las personas siguen disponibles para lo que lo necesite.
+- La calculadora de pérdidas estima cuánto dinero se deja de ingresar con los números del propio negocio, sin medias del sector: llamadas al día, días de apertura, porcentaje sin contestar, cuántas personas vuelven a llamar y valor de una reserva.
+
 ## Calculadoras gratuitas
 
 <!-- calculadoras:inicio -->

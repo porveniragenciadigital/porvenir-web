@@ -1,0 +1,10 @@
+/* Mismo ancho de contenido que la home en las páginas interiores.
+   El contenedor compilado de la home lleva 1,5rem de relleno a cada lado, así que
+   su contenido mide el punto de corte menos 3rem. Aquí se replica esa medida.
+   En móvil se mantienen los márgenes de cada página. */
+@media (min-width: 768px)  { main .container.px-6 { max-width: calc(768px + 3rem); } }
+@media (min-width: 1024px) { main .container.px-6 { max-width: calc(1024px + 3rem); } }
+@media (min-width: 1280px) { main .container.px-6 { max-width: calc(1280px + 3rem); } }
+@media (min-width: 1536px) { main .container.px-6 { max-width: calc(1536px + 3rem); } }
+/* Páginas legales: el contenedor no tiene relleno propio. */
+@media (min-width: 768px) { main > .container:not(.px-6) { padding-inline: 1.5rem; } }

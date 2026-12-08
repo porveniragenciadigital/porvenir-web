@@ -74,6 +74,8 @@
             border-color: #ff7a48;
         }
     </style>
+    <script src="/assets/js/consentimiento.js" defer></script>
+    <link rel="stylesheet" href="/assets/css/contraste.css">
 </head>
 
 <body class="flex flex-col h-screen relative items-center justify-center">
@@ -99,7 +101,7 @@
 
         <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
             <a href="/"
-                class="group relative px-8 py-4 bg-brand-orange text-white overflow-hidden rounded-full shadow-[0_0_20px_rgba(255,122,72,0.4)] hover:shadow-[0_0_40px_rgba(255,122,72,0.6)] transition-all duration-300">
+                class="group relative px-8 py-4 bg-brand-orange text-brand-darkest overflow-hidden rounded-full shadow-[0_0_20px_rgba(255,122,72,0.4)] hover:shadow-[0_0_40px_rgba(255,122,72,0.6)] transition-all duration-300">
                 <span class="relative z-10 font-bold text-xs tracking-widest uppercase flex items-center gap-2">
                     <i data-lucide="arrow-left" class="w-4 h-4"></i> Volver al Inicio
                 </span>
@@ -113,7 +115,7 @@
     </main>
 
     <div class="absolute bottom-10 w-full text-center border-t border-white/5 pt-6">
-        <p class="text-gray-600 text-[10px] font-bold uppercase tracking-widest">Código de estado: 404_NOT_FOUND</p>
+        <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest">Código de estado: 404_NOT_FOUND</p>
     </div>
 
     <script>
@@ -124,17 +126,6 @@
             cursorDot.style.left = `${e.clientX}px`; cursorDot.style.top = `${e.clientY}px`;
             cursorOutline.animate({ left: `${e.clientX}px`, top: `${e.clientY}px` }, { duration: 500, fill: "forwards" });
         });
-
-        // Analytics
-        const GA_ID = 'G-97DY09F2P2';
-        var script = document.createElement('script');
-        script.async = true;
-        script.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
-        document.head.appendChild(script);
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', GA_ID);
     </script>
 </body>
 

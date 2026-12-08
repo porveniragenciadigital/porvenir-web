@@ -156,6 +156,14 @@
         body.light footer .text-gray-500 { color:#6b7280 !important; }
         body.light footer .text-white { color:#051024 !important; }
     </style>
+    <script src="../assets/js/consentimiento.js" defer></script>
+    <style>
+        /* Contraste WCAG AA */
+        body.light main strong { color: #051024 !important; }
+        body.light a[href$="#contacto"].text-white { color: #051024 !important; }
+    </style>
+    <link rel="stylesheet" href="../assets/css/contraste.css">
+    <link rel="stylesheet" href="../assets/css/ancho.css">
 </head>
 
 <body class="antialiased relative selection:bg-brand-orange selection:text-white">
@@ -216,7 +224,7 @@
                 <svg id="theme-icon-sun" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
                 <svg id="theme-icon-moon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
             </button>
-            <a href="../index.html#contacto" class="flex items-center text-xs font-bold uppercase tracking-widest text-white bg-brand-orange/10 px-4 py-3 rounded-3xl border border-brand-orange/50 hover:bg-brand-orange hover:text-white transition-all">Contactar</a>
+            <a href="../index.html#contacto" class="flex items-center text-xs font-bold uppercase tracking-widest text-white bg-brand-orange/10 px-4 py-3 rounded-3xl border border-brand-orange/50 hover:bg-brand-orange hover:text-brand-darkest transition-all">Contactar</a>
         </div>
         <button class="min-[769px]:hidden relative z-50 flex items-center p-2 -mr-2" onclick="toggleMobileMenu()" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
             <svg class="w-7 h-7 text-brand-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -263,7 +271,7 @@ function toggleMobileMenu(){var m=document.getElementById('mobile-menu');m.style
         </div>
 
         <div class="container mx-auto">
-            <nav aria-label="breadcrumb" class="text-xs text-gray-500 flex items-center gap-2 mb-8">
+            <nav aria-label="breadcrumb" class="text-xs text-gray-400 flex items-center gap-2 mb-8">
                 <a href="../index.html" class="hover:text-brand-orange transition-colors">Inicio</a>
                 <span>/</span>
                 <span class="text-gray-400">Aviso Legal</span>
@@ -334,22 +342,22 @@ function toggleMobileMenu(){var m=document.getElementById('mobile-menu');m.style
             </div>
             <nav aria-label="Servicios" class="flex flex-col items-center min-[769px]:items-start gap-2">
                 <p class="text-[10px] font-bold uppercase tracking-widest text-white mb-1">Servicios</p>
-                <a href="diseno-web-ciudad-real.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Diseño Web</a>
-                <a href="desarrollo-web-ciudad-real.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Desarrollo Web</a>
-                <a href="agencia-ia-ciudad-real.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">IA &amp; Automatización</a>
-                <a href="apps-moviles-ciudad-real.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Apps Móviles</a>
-                <a href="formacion-ia-empresas-ciudad-real.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Formación IA</a>
-                <a href="partner-tecnologico.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Partner tecnológico</a>
+                <a href="diseno-web-ciudad-real.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Diseño Web</a>
+                <a href="desarrollo-web-ciudad-real.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Desarrollo Web</a>
+                <a href="agencia-ia-ciudad-real.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">IA &amp; Automatización</a>
+                <a href="apps-moviles-ciudad-real.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Apps Móviles</a>
+                <a href="formacion-ia-empresas-ciudad-real.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Formación IA</a>
+                <a href="partner-tecnologico.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Partner tecnológico</a>
             </nav>
             <nav aria-label="Legal" class="flex flex-col items-center min-[769px]:items-start gap-2">
                 <p class="text-[10px] font-bold uppercase tracking-widest text-white mb-1">Legal</p>
-                <a href="aviso-legal.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Aviso legal</a>
-                <a href="politica-privacidad.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Política de privacidad</a>
-                <a href="politica-cookies.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Política de cookies</a>
+                <a href="aviso-legal.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Aviso legal</a>
+                <a href="politica-privacidad.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Política de privacidad</a>
+                <a href="politica-cookies.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Política de cookies</a>
             </nav>
         </div>
         <div class="border-t border-white/5 pt-3 pb-1 text-center">
-            <p class="text-gray-600 text-[10px] font-bold uppercase tracking-widest">&copy; 2026 Porvenir Agencia Digital · Ciudad Real, España. Todos los derechos reservados.</p>
+            <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest">&copy; 2026 Porvenir Agencia Digital · Ciudad Real, España. Todos los derechos reservados.</p>
         </div>
     </div>
 </footer>

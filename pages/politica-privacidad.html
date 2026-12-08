@@ -145,6 +145,14 @@
         body.light footer .text-gray-500 { color:#6b7280 !important; }
         body.light footer .text-white { color:#051024 !important; }
     </style>
+    <script src="../assets/js/consentimiento.js" defer></script>
+    <style>
+        /* Contraste WCAG AA */
+        body.light main strong { color: #051024 !important; }
+        body.light a[href$="#contacto"].text-white { color: #051024 !important; }
+    </style>
+    <link rel="stylesheet" href="../assets/css/contraste.css">
+    <link rel="stylesheet" href="../assets/css/ancho.css">
 </head>
 
 <body class="antialiased relative selection:bg-brand-orange selection:text-white">
@@ -205,7 +213,7 @@
                 <svg id="theme-icon-sun" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
                 <svg id="theme-icon-moon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
             </button>
-            <a href="../index.html#contacto" class="flex items-center text-xs font-bold uppercase tracking-widest text-white bg-brand-orange/10 px-4 py-3 rounded-3xl border border-brand-orange/50 hover:bg-brand-orange hover:text-white transition-all">Contactar</a>
+            <a href="../index.html#contacto" class="flex items-center text-xs font-bold uppercase tracking-widest text-white bg-brand-orange/10 px-4 py-3 rounded-3xl border border-brand-orange/50 hover:bg-brand-orange hover:text-brand-darkest transition-all">Contactar</a>
         </div>
         <button class="min-[769px]:hidden relative z-50 flex items-center p-2 -mr-2" onclick="toggleMobileMenu()" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
             <svg class="w-7 h-7 text-brand-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -250,7 +258,7 @@ function toggleMobileMenu(){var m=document.getElementById('mobile-menu');m.style
         <div class="absolute top-20 right-0 w-[300px] aspect-square bg-brand-orange/5 rounded-full blur-[80px] pointer-events-none"></div>
 
         <div class="container mx-auto">
-            <nav aria-label="breadcrumb" class="text-xs text-gray-500 flex items-center gap-2 mb-8">
+            <nav aria-label="breadcrumb" class="text-xs text-gray-400 flex items-center gap-2 mb-8">
                 <a href="../index.html" class="hover:text-brand-orange transition-colors">Inicio</a>
                 <span>/</span>
                 <span class="text-gray-400">Política de Privacidad</span>
@@ -261,26 +269,61 @@ function toggleMobileMenu(){var m=document.getElementById('mobile-menu');m.style
                 <p class="text-brand-orange text-xs font-bold uppercase tracking-widest mb-10">Protección de Datos (RGPD)</p>
 
                 <div class="legal-content">
-                    <p>En <strong>Porvenir Agencia Digital</strong> nos comprometemos a proteger tu privacidad. Esta política detalla cómo tratamos tus datos personales.</p>
+                    <p>Aquí te contamos qué datos tratamos en <strong>Porvenir Agencia Digital</strong>, para qué y qué puedes hacer con ellos, según el Reglamento General de Protección de Datos (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD).</p>
+                    <p>Última actualización: diciembre de 2026.</p>
 
-                    <h2>1. Responsable del Tratamiento</h2>
-                    <p><strong>Titular:</strong> Teresa Rodríguez de Dios (05735443-W)<br>
+                    <h2>1. Responsable del tratamiento</h2>
+                    <p><strong>Titular:</strong> Teresa Rodríguez de Dios (05735443-W), Ciudad Real, España.<br>
                         <strong>Email:</strong> teresa.rodriguez@porveniragenciadigital.com
                     </p>
 
-                    <h2>2. Finalidad y Legitimación</h2>
-                    <p>Tratamos tus datos para gestionar las consultas enviadas a través de la web y agendar citas. La base legal es tu <strong>consentimiento expreso</strong> al contactar con nosotros.</p>
-
-                    <h2>3. Destinatarios (Herramientas de Terceros)</h2>
-                    <p>Para prestar nuestros servicios utilizamos herramientas seguras:</p>
+                    <h2>2. Qué datos tratamos, para qué y con qué base legal</h2>
                     <ul>
-                        <li><strong>GitHub Pages:</strong> Hosting de la web.</li>
-                        <li><strong>Google Analytics 4:</strong> Análisis de tráfico (datos anonimizados).</li>
-                        <li><strong>Calendly:</strong> Gestión de agenda para reuniones.</li>
+                        <li><strong>Formulario de contacto:</strong> nombre, email, teléfono, servicio que te interesa y mensaje. Para responderte y preparar lo que pidas. Base legal: tu consentimiento.</li>
+                        <li><strong>Correo, teléfono y WhatsApp:</strong> los datos que nos des al escribirnos o llamarnos. Para atender tu consulta. Base legal: tu consentimiento y, si pides una propuesta, las medidas previas a un contrato.</li>
+                        <li><strong>Reserva de sesiones:</strong> los datos que rellenes en Calendly. Para agendar y preparar la reunión. Base legal: las medidas previas a un contrato que tú solicitas.</li>
+                        <li><strong>Calculadoras e informe en PDF:</strong> se explica en el apartado 6.</li>
+                        <li><strong>Medición de visitas:</strong> datos de navegación mediante cookies de Google Analytics. Para saber qué páginas se usan. Base legal: tu consentimiento. Más información en la <a href="politica-cookies.html">política de cookies</a>.</li>
+                        <li><strong>Datos técnicos:</strong> tu dirección IP y datos de tu navegador, que reciben los servidores que alojan la web y sus tipografías y librerías. Para que la página cargue y sea segura. Base legal: nuestro interés legítimo.</li>
+                    </ul>
+                    <p>Los campos marcados como obligatorios son necesarios para atenderte. No tomamos decisiones automatizadas con efectos sobre ti ni vendemos tus datos.</p>
+
+                    <h2>3. Quién puede acceder a tus datos</h2>
+                    <p>No cedemos tus datos a terceros salvo obligación legal. Para funcionar usamos estos proveedores, que los tratan por encargo nuestro o para prestar su propio servicio:</p>
+                    <ul>
+                        <li><strong>GitHub Pages</strong> (GitHub, Inc.): alojamiento de la web.</li>
+                        <li><strong>EmailJS</strong> (EmailJS Pte. Ltd.): envío del formulario de contacto. Sus servidores están en Estados Unidos.</li>
+                        <li><strong>Make</strong> (Celonis, Inc.): aviso y registro de las descargas del informe. Los datos se guardan en su zona europea.</li>
+                        <li><strong>Calendly</strong> (Calendly, LLC): agenda de reuniones.</li>
+                        <li><strong>Google</strong> (Google Ireland Limited): Analytics y tipografías.</li>
+                        <li><strong>Redes de distribución de librerías</strong> (jsDelivr, unpkg y Tailwind CDN): carga de componentes de la web.</li>
+                        <li><strong>WhatsApp</strong> (WhatsApp Ireland Limited): solo si decides escribirnos por ahí.</li>
                     </ul>
 
-                    <h2>4. Tus Derechos</h2>
-                    <p>Puedes ejercer tus derechos de acceso, rectificación, supresión y oposición enviando un email a nuestra dirección de contacto.</p>
+                    <h2>4. Transferencias fuera del Espacio Económico Europeo</h2>
+                    <p>Algunos de estos proveedores están en Estados Unidos o pueden acceder a los datos desde fuera del Espacio Económico Europeo. En esos casos la transferencia se apoya en el Marco de Privacidad de Datos UE-EE. UU. o en las cláusulas contractuales tipo aprobadas por la Comisión Europea. Puedes pedirnos más información sobre esas garantías.</p>
+
+                    <h2>5. Cuánto tiempo guardamos tus datos</h2>
+                    <p>Las consultas y reservas se guardan el tiempo necesario para atenderte y mantener la relación contigo. Después se conservan bloqueadas durante los plazos en que pueda exigirse alguna responsabilidad legal. Los plazos de las calculadoras están en el apartado 6.</p>
+
+                    <h2 id="calculadora" style="scroll-margin-top:7rem">6. Calculadoras de pérdidas e informe en PDF</h2>
+                    <p>Puedes usar nuestras calculadoras y ver el resultado sin dar ningún dato personal. Las cifras que escribes se calculan en tu navegador y el informe en PDF también se crea en tu dispositivo. El PDF no se nos envía.</p>
+                    <p>Cuando descargas el informe nos llegan solo estos datos:</p>
+                    <ul>
+                        <li>Tu nombre y tu email.</li>
+                        <li>El nombre de tu negocio y el sector de la calculadora.</li>
+                        <li>La pérdida estimada al mes y al año.</li>
+                        <li>Si esa pérdida supera el mínimo a partir del cual te proponemos una sesión.</li>
+                        <li>Si aceptas que te escribamos para ofrecerte nuestros servicios.</li>
+                        <li>La fecha de la descarga.</li>
+                    </ul>
+                    <p><strong>Para qué:</strong> preparar tu informe y registrar su descarga. Solo si marcas la casilla opcional, escribirte por email para ofrecerte nuestros servicios.</p>
+                    <p><strong>Base legal:</strong> tu consentimiento (artículo 6.1.a del RGPD y artículo 21 de la Ley 34/2002 para las comunicaciones comerciales). Son dos permisos separados y puedes retirar cualquiera cuando quieras sin que afecte a lo hecho antes.</p>
+                    <p><strong>Cuánto tiempo:</strong> 30 días si no aceptas las comunicaciones comerciales. Si las aceptas, hasta que te des de baja.</p>
+                    <p><strong>Cómo darte de baja:</strong> escribe a teresa.rodriguez@porveniragenciadigital.com o responde a cualquiera de nuestros correos.</p>
+
+                    <h2>7. Tus derechos</h2>
+                    <p>Puedes pedir el acceso, la rectificación, la supresión, la limitación, la portabilidad o la oposición y retirar tu consentimiento escribiendo a teresa.rodriguez@porveniragenciadigital.com. Si crees que no hemos tratado bien tus datos, puedes reclamar ante la <a href="https://www.aepd.es" target="_blank" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
                 </div>
             </div>
         </div>
@@ -304,22 +347,22 @@ function toggleMobileMenu(){var m=document.getElementById('mobile-menu');m.style
             </div>
             <nav aria-label="Servicios" class="flex flex-col items-center min-[769px]:items-start gap-2">
                 <p class="text-[10px] font-bold uppercase tracking-widest text-white mb-1">Servicios</p>
-                <a href="diseno-web-ciudad-real.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Diseño Web</a>
-                <a href="desarrollo-web-ciudad-real.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Desarrollo Web</a>
-                <a href="agencia-ia-ciudad-real.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">IA &amp; Automatización</a>
-                <a href="apps-moviles-ciudad-real.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Apps Móviles</a>
-                <a href="formacion-ia-empresas-ciudad-real.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Formación IA</a>
-                <a href="partner-tecnologico.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Partner tecnológico</a>
+                <a href="diseno-web-ciudad-real.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Diseño Web</a>
+                <a href="desarrollo-web-ciudad-real.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Desarrollo Web</a>
+                <a href="agencia-ia-ciudad-real.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">IA &amp; Automatización</a>
+                <a href="apps-moviles-ciudad-real.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Apps Móviles</a>
+                <a href="formacion-ia-empresas-ciudad-real.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Formación IA</a>
+                <a href="partner-tecnologico.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Partner tecnológico</a>
             </nav>
             <nav aria-label="Legal" class="flex flex-col items-center min-[769px]:items-start gap-2">
                 <p class="text-[10px] font-bold uppercase tracking-widest text-white mb-1">Legal</p>
-                <a href="aviso-legal.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Aviso legal</a>
-                <a href="politica-privacidad.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Política de privacidad</a>
-                <a href="politica-cookies.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Política de cookies</a>
+                <a href="aviso-legal.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Aviso legal</a>
+                <a href="politica-privacidad.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Política de privacidad</a>
+                <a href="politica-cookies.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Política de cookies</a>
             </nav>
         </div>
         <div class="border-t border-white/5 pt-3 pb-1 text-center">
-            <p class="text-gray-600 text-[10px] font-bold uppercase tracking-widest">&copy; 2026 Porvenir Agencia Digital &middot; Ciudad Real, España. Todos los derechos reservados.</p>
+            <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest">&copy; 2026 Porvenir Agencia Digital &middot; Ciudad Real, España. Todos los derechos reservados.</p>
         </div>
     </div>
 </footer>

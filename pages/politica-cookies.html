@@ -106,6 +106,14 @@
         body.light footer .text-gray-500 { color:#6b7280 !important; }
         body.light footer .text-white { color:#051024 !important; }
     </style>
+    <script src="../assets/js/consentimiento.js" defer></script>
+    <style>
+        /* Contraste WCAG AA */
+        body.light main strong { color: #051024 !important; }
+        body.light a[href$="#contacto"].text-white { color: #051024 !important; }
+    </style>
+    <link rel="stylesheet" href="../assets/css/contraste.css">
+    <link rel="stylesheet" href="../assets/css/ancho.css">
 </head>
 
 <body class="antialiased relative selection:bg-brand-orange selection:text-white">
@@ -166,7 +174,7 @@
                 <svg id="theme-icon-sun" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
                 <svg id="theme-icon-moon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
             </button>
-            <a href="../index.html#contacto" class="flex items-center text-xs font-bold uppercase tracking-widest text-white bg-brand-orange/10 px-4 py-3 rounded-3xl border border-brand-orange/50 hover:bg-brand-orange hover:text-white transition-all">Contactar</a>
+            <a href="../index.html#contacto" class="flex items-center text-xs font-bold uppercase tracking-widest text-white bg-brand-orange/10 px-4 py-3 rounded-3xl border border-brand-orange/50 hover:bg-brand-orange hover:text-brand-darkest transition-all">Contactar</a>
         </div>
         <button class="min-[769px]:hidden relative z-50 flex items-center p-2 -mr-2" onclick="toggleMobileMenu()" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
             <svg class="w-7 h-7 text-brand-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -207,9 +215,9 @@
 <script>function toggleMobileSrv(){var l=document.getElementById("mobile-srv-list");var i=document.getElementById("mobile-srv-icon");var b=document.getElementById("mobile-srv-btn");var show=l.style.display==="none";l.style.display=show?"flex":"none";i.style.transform=show?"rotate(180deg)":"";b.setAttribute("aria-expanded",show);}
 function toggleMobileMenu(){var m=document.getElementById('mobile-menu');m.style.display=m.style.display==='none'?'flex':'none';}</script>
 
-    <main class="pt-32 pb-20 px-6 relative z-10">
+    <main class="pt-32 pb-20 px-6 md:px-12 relative z-10">
         <div class="container mx-auto">
-            <nav aria-label="breadcrumb" class="text-xs text-gray-500 flex items-center gap-2 mb-8">
+            <nav aria-label="breadcrumb" class="text-xs text-gray-400 flex items-center gap-2 mb-8">
                 <a href="../index.html" class="hover:text-brand-orange transition-colors">Inicio</a>
                 <span>/</span>
                 <span class="text-gray-400">Política de Cookies</span>
@@ -219,36 +227,41 @@ function toggleMobileMenu(){var m=document.getElementById('mobile-menu');m.style
                 <p class="text-brand-orange text-xs font-bold uppercase tracking-widest mb-10">Uso de tecnologías de
                     rastreo</p>
 
-                <p class="mb-4 text-gray-400">Esta web utiliza cookies propias y de terceros para conseguir que la
-                    navegación sea funcional y para analizar el tráfico.</p>
+                <p class="mb-4 text-gray-400">Una cookie es un pequeño archivo que una web guarda en tu navegador. Aquí solo usamos cookies de medición y únicamente si las aceptas. Si las rechazas o no eliges nada, no se instalan y la web funciona igual.</p>
+                <p class="mb-4 text-gray-400">Última actualización: diciembre de 2026.</p>
 
-                <h2 class="text-xl font-bold text-brand-orange mt-8 mb-4">Cookies que utilizamos</h2>
-
+                <h2 class="text-xl font-bold text-brand-orange mt-8 mb-4">Cookies de medición (solo con tu permiso)</h2>
                 <div class="overflow-x-auto">
                     <table class="w-full">
                         <thead>
-                            <tr>
-                                <th>Nombre</th>
-                                <th>Proveedor</th>
-                                <th>Finalidad</th>
-                                <th>Duración</th>
-                            </tr>
+                            <tr><th>Nombre</th><th>Proveedor</th><th>Finalidad</th><th>Duración</th></tr>
                         </thead>
                         <tbody>
-                            <tr>
-                                <td>_ga, _ga_XXXX</td>
-                                <td>Google Analytics</td>
-                                <td>Analítica (Mide visitas anónimas)</td>
-                                <td>2 años</td>
-                            </tr>
+                            <tr><td>_ga</td><td>Google Analytics (Google Ireland Limited)</td><td>Distinguir visitantes para contar visitas</td><td>2 años</td></tr>
+                            <tr><td>_ga_97DY09F2P2</td><td>Google Analytics (Google Ireland Limited)</td><td>Mantener el estado de la visita</td><td>2 años</td></tr>
                         </tbody>
                     </table>
                 </div>
 
-                <h2 class="text-xl font-bold text-brand-orange mt-8 mb-4">¿Cómo desactivarlas?</h2>
-                <p class="mb-4 text-gray-400">Puede usted permitir, bloquear o eliminar las cookies instaladas en su
-                    equipo mediante la configuración de las opciones de su navegador (Chrome, Firefox, Safari, Edge).
-                </p>
+                <h2 class="text-xl font-bold text-brand-orange mt-8 mb-4">Lo que se guarda para que la web funcione</h2>
+                <p class="mb-4 text-gray-400">No son cookies de seguimiento. Se guardan en tu navegador (almacenamiento local), no se envían a nadie y no necesitan permiso.</p>
+                <div class="overflow-x-auto">
+                    <table class="w-full">
+                        <thead>
+                            <tr><th>Nombre</th><th>Finalidad</th><th>Duración</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>porvenir_cookies y porvenir_cookies_fecha</td><td>Recordar si has aceptado o rechazado</td><td>24 meses</td></tr>
+                            <tr><td>theme</td><td>Recordar el tema claro u oscuro</td><td>Hasta que lo borres</td></tr>
+                            <tr><td>lang</td><td>Recordar el idioma elegido</td><td>Hasta que lo borres</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2 class="text-xl font-bold text-brand-orange mt-8 mb-4">Cómo cambiar de opinión</h2>
+                <p class="mb-4 text-gray-400">Puedes aceptar o rechazar cuando quieras con este botón o con «Configurar cookies», al pie de cada página. Al rechazar se borran las cookies de medición.</p>
+                <p class="mb-4"><button type="button" data-configurar-cookies class="px-6 py-3 rounded-full bg-brand-orange text-brand-darkest font-bold text-sm">Configurar cookies</button></p>
+                <p class="mb-4 text-gray-400">También puedes bloquearlas o borrarlas desde los ajustes de tu navegador. Si Google trata datos fuera del Espacio Económico Europeo, se aplican las garantías explicadas en la <a class="text-brand-orange underline" href="politica-privacidad.html">política de privacidad</a>.</p>
             </div>
         </div>
     </main>
@@ -271,22 +284,22 @@ function toggleMobileMenu(){var m=document.getElementById('mobile-menu');m.style
             </div>
             <nav aria-label="Servicios" class="flex flex-col items-center min-[769px]:items-start gap-2">
                 <p class="text-[10px] font-bold uppercase tracking-widest text-white mb-1">Servicios</p>
-                <a href="diseno-web-ciudad-real.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Diseño Web</a>
-                <a href="desarrollo-web-ciudad-real.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Desarrollo Web</a>
-                <a href="agencia-ia-ciudad-real.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">IA &amp; Automatización</a>
-                <a href="apps-moviles-ciudad-real.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Apps Móviles</a>
-                <a href="formacion-ia-empresas-ciudad-real.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Formación IA</a>
-                <a href="partner-tecnologico.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Partner tecnológico</a>
+                <a href="diseno-web-ciudad-real.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Diseño Web</a>
+                <a href="desarrollo-web-ciudad-real.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Desarrollo Web</a>
+                <a href="agencia-ia-ciudad-real.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">IA &amp; Automatización</a>
+                <a href="apps-moviles-ciudad-real.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Apps Móviles</a>
+                <a href="formacion-ia-empresas-ciudad-real.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Formación IA</a>
+                <a href="partner-tecnologico.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Partner tecnológico</a>
             </nav>
             <nav aria-label="Legal" class="flex flex-col items-center min-[769px]:items-start gap-2">
                 <p class="text-[10px] font-bold uppercase tracking-widest text-white mb-1">Legal</p>
-                <a href="aviso-legal.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Aviso legal</a>
-                <a href="politica-privacidad.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Política de privacidad</a>
-                <a href="politica-cookies.html" class="text-xs text-gray-500 hover:text-brand-orange transition-colors">Política de cookies</a>
+                <a href="aviso-legal.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Aviso legal</a>
+                <a href="politica-privacidad.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Política de privacidad</a>
+                <a href="politica-cookies.html" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Política de cookies</a>
             </nav>
         </div>
         <div class="border-t border-white/5 pt-3 pb-1 text-center">
-            <p class="text-gray-600 text-[10px] font-bold uppercase tracking-widest">&copy; 2026 Porvenir Agencia Digital &middot; Ciudad Real, España. Todos los derechos reservados.</p>
+            <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest">&copy; 2026 Porvenir Agencia Digital &middot; Ciudad Real, España. Todos los derechos reservados.</p>
         </div>
     </div>
 </footer>

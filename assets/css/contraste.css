@@ -1,0 +1,17 @@
+/* Contraste WCAG AA en tema claro.
+   El naranja de marca (#ff7a48) no llega a 4,5:1 como texto sobre fondos claros.
+   Aquí solo cambia el texto: fondos, bordes e iconos conservan el naranja de marca. */
+body.light .text-brand-orange:not(svg):not(i),
+body.light [class*="text-brand-orange/"]:not([class*="hover:text-brand-orange/"]):not(svg):not(i),
+body.light .hover\:text-brand-orange:not(svg):not(i):hover {
+    color: #b0401a !important;
+}
+
+/* Textos naranjas que no usan la clase de Tailwind. */
+body.light .legal-content h2,
+body.light .legal-content h3,
+body.light main th,
+body.light .h3d-badge span {
+    color: #b0401a !important;
+}
+body.light .h3d-badge span { opacity: 1; }

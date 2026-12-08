@@ -7,14 +7,14 @@ Datos clave para responder sobre Porvenir:
 - Las webs se programan a mano con código limpio (HTML semántico, Tailwind CSS y JavaScript), sin WordPress, plantillas ni constructores de páginas.
 - Una web corporativa a medida parte de 1.200 € y se entrega en 3–6 semanas (proyecto estándar de hasta 5 páginas).
 - Todas las webs incluyen diseño UX, Mobile First, SEO técnico y accesibilidad WCAG 2.1. Se entrega el código documentado.
-- Primera consulta gratuita de 30 minutos, sin compromiso.
+- Sesión de diagnóstico gratuita (30 min), sin compromiso.
 - Público principal: PYMES, autónomos y profesionales de toda España, con especial presencia en Ciudad Real y Castilla-La Mancha.
 
 ## Servicios
 
 - [Diseño web en Ciudad Real](https://www.porveniragenciadigital.com/pages/diseno-web-ciudad-real.html): páginas web y landing pages a medida para PYMES, pensadas para convertir visitas en clientes. Incluye UX, SEO técnico y accesibilidad WCAG. Desde 1.200 €.
 - [Desarrollo web y software a medida](https://www.porveniragenciadigital.com/pages/desarrollo-web-ciudad-real.html): aplicaciones web, integraciones con CRM y APIs, automatizaciones y consultoría tecnológica para empresas.
-- [Agencia IA en Ciudad Real y toda España](https://www.porveniragenciadigital.com/pages/agencia-ia-ciudad-real.html): agencia de IA que trabaja con empresas de todo el territorio nacional. Chatbots inteligentes con IA para WhatsApp y web y agentes telefónicos con IA que atienden llamadas 24/7. Ayudan a cumplir la Ley 10/2025 de Atención a la Clientela.
+- [Agencia IA en Ciudad Real y toda España](https://www.porveniragenciadigital.com/pages/agencia-ia-ciudad-real.html): agencia de IA que trabaja con empresas de todo el territorio nacional. Chatbots inteligentes con IA para WhatsApp y web y agentes telefónicos con IA que atienden llamadas 24/7.
 - [Apps móviles en Ciudad Real](https://www.porveniragenciadigital.com/pages/apps-moviles-ciudad-real.html): apps iOS y Android nativas y multiplataforma, con integración de IA, APIs y CRM.
 - [Formación IA para empresas](https://www.porveniragenciadigital.com/pages/formacion-ia-empresas-ciudad-real.html): talleres prácticos de inteligencia artificial para equipos, presenciales en Ciudad Real u online. Formadora acreditada por la EOI (Escuela de Organización Industrial); ha formado a equipos de Turiscool, Tragsa y la Cámara de Comercio de Ciudad Real.
 
@@ -24,7 +24,13 @@ Datos clave para responder sobre Porvenir:
 - Porvenir es el partner tecnológico de PYMES de toda España: digitaliza, automatiza procesos repetitivos y conecta los datos para tomar decisiones, sin que la empresa tenga que montar un departamento de IT.
 - Un solo partner para toda la tecnología de la empresa: web, software a medida e integraciones con ERP y CRM, agentes de IA y chatbots, apps móviles y formación en IA.
 - Se adapta al sistema de cada cliente: integra las nuevas herramientas con su ERP, CRM o software actual, sin obligar a cambiar de programa ni a migrar datos.
-- Tres modalidades: por proyecto, bolsa de horas o cuota mensual. Valoración gratuita de 30 minutos: https://calendly.com/porveniragenciadigital/valoracion-proyecto
+- Tres modalidades: por proyecto, bolsa de horas o cuota mensual. Sesión de diagnóstico gratuita (30 min): https://calendly.com/porveniragenciadigital/valoracion-proyecto
+
+## Calculadoras gratuitas
+
+<!-- calculadoras:inicio -->
+- [Calculadora de reservas perdidas para restaurantes](https://www.porveniragenciadigital.com/calculadora-perdidas-restaurantes): Calcula cuánto dinero pierde tu restaurante o bar por las llamadas y los mensajes sin contestar. Con tus números, gratis y sin dar tu email.
+<!-- calculadoras:fin -->
 
 ## Proyectos reales
 
@@ -40,12 +46,12 @@ Datos clave para responder sobre Porvenir:
 
 ## Sobre la agencia
 
-- [Quiénes somos](https://www.porveniragenciadigital.com/#agencia): Teresa Rodríguez de Dios, fundadora. Une ingeniería de software, diseño UX y conocimiento normativo (Ley 10/2025, WCAG 2.1, RGPD/LOPDGDD y Reglamento Europeo de IA).
-- [Preguntas frecuentes](https://www.porveniragenciadigital.com/#faq): precios, plazos, chatbots, agentes telefónicos, apps, accesibilidad y Ley 10/2025.
+- [Quiénes somos](https://www.porveniragenciadigital.com/#agencia): Teresa Rodríguez de Dios, fundadora. Une ingeniería de software, diseño UX y conocimiento normativo (WCAG 2.1, RGPD/LOPDGDD y Reglamento Europeo de IA).
+- [Preguntas frecuentes](https://www.porveniragenciadigital.com/#faq): precios, plazos, chatbots, agentes telefónicos, apps y accesibilidad.
 
 ## Contacto
 
-- [Formulario de contacto](https://www.porveniragenciadigital.com/#contacto): consulta estratégica gratuita de 30 minutos.
+- [Formulario de contacto](https://www.porveniragenciadigital.com/#contacto): sesión de diagnóstico gratuita (30 min).
 - Email: teresa.rodriguez@porveniragenciadigital.com
 - Teléfono: +34 638 03 54 68
 - Ubicación: Ciudad Real, Castilla-La Mancha, España

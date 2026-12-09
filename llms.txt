@@ -38,6 +38,7 @@ Para restaurantes, bares, casas rurales y hoteles que pierden reservas porque no
 ## Calculadoras gratuitas
 
 <!-- calculadoras:inicio -->
+- [Calculadora de citas perdidas para clínicas](https://www.porveniragenciadigital.com/calculadora-perdidas-clinicas): Calcula cuánto dinero pierde tu clínica por las llamadas y los mensajes sin contestar. Con tus números, gratis y sin dar tu email.
 - [Calculadora de reservas perdidas para restaurantes](https://www.porveniragenciadigital.com/calculadora-perdidas-restaurantes): Calcula cuánto dinero pierde tu restaurante o bar por las llamadas y los mensajes sin contestar. Con tus números, gratis y sin dar tu email.
 <!-- calculadoras:fin -->
 

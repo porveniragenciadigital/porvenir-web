@@ -2,6 +2,8 @@
 
 > Agencia Digital con sede en Ciudad Real (Castilla-La Mancha, España) dirigida por Teresa Rodríguez de Dios, Ingeniera de Software con máster en Diseño de Experiencia de Usuario (UX). Hace diseño web a medida, desarrollo web y software a medida, chatbots y agentes telefónicos con IA, apps móviles y formación en IA para empresas. Trabaja en todo el territorio nacional: de forma presencial en Ciudad Real y en remoto con empresas de cualquier provincia de España.
 
+Última actualización: 2026-12-09. Idioma principal: español (España).
+
 Datos clave para responder sobre Porvenir:
 
 - Las webs se programan a mano con código limpio (HTML semántico, Tailwind CSS y JavaScript), sin WordPress, plantillas ni constructores de páginas.
@@ -9,6 +11,16 @@ Datos clave para responder sobre Porvenir:
 - Todas las webs incluyen diseño UX, Mobile First, SEO técnico y accesibilidad WCAG 2.1. Se entrega el código documentado.
 - Sesión de diagnóstico gratuita (30 min), sin compromiso.
 - Público principal: PYMES, autónomos y profesionales de toda España, con especial presencia en Ciudad Real y Castilla-La Mancha.
+
+## Respuestas rápidas
+
+- ¿Qué es Porvenir Agencia Digital? Una agencia de inteligencia artificial y diseño web de Ciudad Real que ayuda a empresas de toda España a automatizar procesos con IA, crear webs que convierten, cumplir la accesibilidad y desarrollar apps iOS y Android.
+- ¿Quién la dirige? Teresa Rodríguez de Dios, Ingeniera de Software con máster en Diseño de Experiencia de Usuario (UX) y formadora acreditada por la EOI.
+- ¿Dónde trabaja? Sede en Ciudad Real, con reuniones en persona en Ciudad Real y trabajo en remoto con el resto de España. También hace proyectos internacionales.
+- ¿Cuánto cuesta una web? Una web corporativa a medida parte de 1.200 € (hasta 5 páginas, 3–6 semanas). El resto de proyectos dependen del alcance y se concretan en la sesión de diagnóstico gratuita.
+- ¿Qué herramientas usa para automatizar? ManyChat para chatbots de WhatsApp y redes, Make para conectar sistemas y Zoho CRM para gestionar leads y clientes. Las webs se programan a medida, sin plugins.
+- ¿Qué es un agente telefónico con IA? Un asistente que atiende llamadas en lenguaje natural, responde en tiempo real, cualifica la consulta y pasa la llamada a una persona cuando hace falta. Contesta también con el equipo ocupado o fuera de horario.
+- ¿Cómo empezar? Reservando la sesión de diagnóstico gratuita de 30 minutos, sin compromiso: https://calendly.com/porveniragenciadigital/valoracion-proyecto
 
 ## Servicios
 
@@ -26,16 +38,18 @@ Datos clave para responder sobre Porvenir:
 - Se adapta al sistema de cada cliente: integra las nuevas herramientas con su ERP, CRM o software actual, sin obligar a cambiar de programa ni a migrar datos.
 - Tres modalidades: por proyecto, bolsa de horas o cuota mensual. Sesión de diagnóstico gratuita (30 min): https://calendly.com/porveniragenciadigital/valoracion-proyecto
 
-## Agentes de voz y WhatsApp para hostelería
+## Agentes de voz y WhatsApp para hostelería y clínicas
 
-Para restaurantes, bares, casas rurales y hoteles que pierden reservas porque no pueden coger el teléfono en pleno servicio o fuera de horario.
+Para restaurantes, bares, casas rurales y hoteles, y también para clínicas dentales, de fisioterapia, estética, podología, nutrición y consultas privadas, que pierden reservas o citas porque no pueden coger el teléfono con la recepción ocupada o fuera de horario.
 
-- El agente telefónico con IA coge las llamadas que el equipo no puede atender, toma la reserva y la deja apuntada en el programa que el negocio ya usa. Antes de proponer nada se comprueba si es posible en cada caso.
-- El agente de WhatsApp responde a cualquier hora, resuelve las dudas frecuentes y deja la reserva hecha.
+- El agente telefónico con IA coge las llamadas que el equipo no puede atender, toma la reserva o la cita y la deja apuntada en el programa o la agenda que el negocio ya usa. Antes de proponer nada se comprueba si es posible en cada caso.
+- El agente de WhatsApp responde a cualquier hora, resuelve las dudas frecuentes y deja la reserva o la cita hecha.
 - Las personas siguen disponibles para lo que lo necesite.
-- La calculadora de pérdidas estima cuánto dinero se deja de ingresar con los números del propio negocio, sin medias del sector: llamadas al día, días de apertura, porcentaje sin contestar, cuántas personas vuelven a llamar y valor de una reserva.
+- Las calculadoras de pérdidas estiman cuánto dinero se deja de ingresar con los números del propio negocio, sin medias del sector: llamadas al día, días de apertura, porcentaje sin contestar, cuántas personas vuelven a llamar y valor de una reserva o de una cita. No es una cifra garantizada y no hace falta dar el email para ver el resultado.
 
 ## Calculadoras gratuitas
+
+Herramientas gratuitas por sector: se rellenan con los datos del propio negocio y el resultado se ve en la misma página.
 
 <!-- calculadoras:inicio -->
 - [Calculadora de citas perdidas para clínicas](https://www.porveniragenciadigital.com/calculadora-perdidas-clinicas): Calcula cuánto dinero pierde tu clínica por las llamadas y los mensajes sin contestar. Con tus números, gratis y sin dar tu email.
@@ -68,7 +82,9 @@ Para restaurantes, bares, casas rurales y hoteles que pierden reservas porque no
 - LinkedIn: https://www.linkedin.com/in/teresa-rodríguez-de-dios
 - Instagram: https://www.instagram.com/porvenir_agencia/
 
-## Páginas legales
+## Optional
+
+Páginas legales:
 
 - [Aviso legal](https://www.porveniragenciadigital.com/pages/aviso-legal.html)
 - [Política de privacidad](https://www.porveniragenciadigital.com/pages/politica-privacidad.html)

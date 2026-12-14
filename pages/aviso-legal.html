@@ -181,7 +181,7 @@
     <div class="hidden min-[769px]:flex justify-center items-center gap-10 text-xs font-bold tracking-[0.15em] uppercase text-gray-400 h-full">
         <div class="services-trigger relative h-full flex items-center">
             <button class="flex items-center gap-1 hover:text-brand-orange transition-colors uppercase" aria-haspopup="true">
-                <span>Servicios</span>
+                <span data-i18n="nav_servicios">Servicios</span>
                 <svg class="w-3 h-3 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <div class="nav-dropdown absolute left-1/2 pt-3 z-50" style="top:100%; transform:translateX(-50%); width:340px;">
@@ -213,9 +213,9 @@
                 </div>
             </div>
         </div>
-        <a href="../index.html#proyectos" class="hover:text-brand-orange transition-colors">Proyectos</a>
-        <a href="../index.html#agencia" class="hover:text-brand-orange transition-colors">Agencia</a>
-        <a href="../index.html#faq" class="hover:text-brand-orange transition-colors">FAQ</a>
+        <a href="../index.html#proyectos" class="hover:text-brand-orange transition-colors" data-i18n="nav_proyectos">Proyectos</a>
+        <a href="../index.html#agencia" class="hover:text-brand-orange transition-colors" data-i18n="nav_agencia">Agencia</a>
+        <a href="../index.html#faq" class="hover:text-brand-orange transition-colors" data-i18n="nav_faq">FAQ</a>
     </div>
     <div class="flex justify-end items-center gap-3">
         <div class="hidden min-[769px]:flex items-center gap-3">
@@ -224,7 +224,7 @@
                 <svg id="theme-icon-sun" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
                 <svg id="theme-icon-moon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
             </button>
-            <a href="../index.html#contacto" class="flex items-center text-xs font-bold uppercase tracking-widest text-white bg-brand-orange/10 px-4 py-3 rounded-3xl border border-brand-orange/50 hover:bg-brand-orange hover:text-brand-darkest transition-all">Contactar</a>
+            <a href="../index.html#contacto" class="flex items-center text-xs font-bold uppercase tracking-widest text-white bg-brand-orange/10 px-4 py-3 rounded-3xl border border-brand-orange/50 hover:bg-brand-orange hover:text-brand-darkest transition-all" data-i18n="nav_contact">Contactar</a>
         </div>
         <button class="min-[769px]:hidden relative z-50 flex items-center p-2 -mr-2" onclick="toggleMobileMenu()" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
             <svg class="w-7 h-7 text-brand-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -232,28 +232,25 @@
     </div>
 </nav>
 <div id="mobile-menu" class="fixed inset-0 bg-brand-darkest z-[100] flex flex-col items-center justify-center gap-8 text-center" style="display:none;">
-    <button onclick="toggleMobileMenu()" class="absolute top-4 right-6 p-2 text-gray-400 hover:text-white" aria-label="Cerrar menú">
+    <button onclick="toggleMobileMenu()" class="absolute top-6 right-6 p-2 text-white" aria-label="Cerrar menú">
         <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
     </button>
-    <a href="../index.html" onclick="toggleMobileMenu()" class="text-2xl font-bold text-white hover:text-brand-orange transition-colors">Inicio</a>
     <div class="flex flex-col items-center gap-2">
-        <button onclick="toggleMobileSrv()" class="text-2xl font-bold text-white hover:text-brand-orange transition-colors flex items-center gap-2" aria-expanded="false" id="mobile-srv-btn">
-            <span>Servicios</span>
-            <svg id="mobile-srv-icon" class="w-5 h-5 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        <button onclick="toggleMobileSrv()" class="text-2xl font-bold text-white hover:text-brand-orange transition-colors flex items-center gap-2" aria-expanded="false" id="mobile-srv-btn"><span data-i18n="nav_servicios">Servicios</span><svg id="mobile-srv-icon" class="w-5 h-5 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
         </button>
         <div id="mobile-srv-list" class="flex flex-col items-center gap-3" style="display:none">
-            <a href="diseno-web-ciudad-real.html" onclick="toggleMobileMenu()" class="text-lg text-gray-300 hover:text-brand-orange transition-colors">Diseño Web &amp; UX</a>
-            <a href="desarrollo-web-ciudad-real.html" onclick="toggleMobileMenu()" class="text-lg text-gray-300 hover:text-brand-orange transition-colors">Desarrollo Web</a>
-            <a href="agencia-ia-ciudad-real.html" onclick="toggleMobileMenu()" class="text-lg text-gray-300 hover:text-brand-orange transition-colors">IA &amp; Automatización</a>
-            <a href="apps-moviles-ciudad-real.html" onclick="toggleMobileMenu()" class="text-lg text-gray-300 hover:text-brand-orange transition-colors">Apps Móviles</a>
-            <a href="formacion-ia-empresas-ciudad-real.html" onclick="toggleMobileMenu()" class="text-lg text-gray-300 hover:text-brand-orange transition-colors">Formación IA</a>
-            <a href="partner-tecnologico.html" onclick="toggleMobileMenu()" class="text-lg text-gray-300 hover:text-brand-orange transition-colors">Partner tecnológico</a>
+            <a href="diseno-web-ciudad-real.html" onclick="toggleMobileMenu()" class="text-lg text-gray-300 hover:text-brand-orange transition-colors" data-i18n="s1_title">Diseño Web &amp; UX</a>
+            <a href="desarrollo-web-ciudad-real.html" onclick="toggleMobileMenu()" class="text-lg text-gray-300 hover:text-brand-orange transition-colors" data-i18n="s5_title">Desarrollo Web</a>
+            <a href="agencia-ia-ciudad-real.html" onclick="toggleMobileMenu()" class="text-lg text-gray-300 hover:text-brand-orange transition-colors" data-i18n="s2_title">IA &amp; Automatización</a>
+            <a href="apps-moviles-ciudad-real.html" onclick="toggleMobileMenu()" class="text-lg text-gray-300 hover:text-brand-orange transition-colors" data-i18n="s3_title">Apps Móviles</a>
+            <a href="formacion-ia-empresas-ciudad-real.html" onclick="toggleMobileMenu()" class="text-lg text-gray-300 hover:text-brand-orange transition-colors" data-i18n="nav_s4">Formación IA</a>
+            <a href="partner-tecnologico.html" onclick="toggleMobileMenu()" class="text-lg text-gray-300 hover:text-brand-orange transition-colors" data-i18n="nav_partner">Partner tecnológico</a>
         </div>
     </div>
-    <a href="../index.html#proyectos" onclick="toggleMobileMenu()" class="text-2xl font-bold text-white hover:text-brand-orange transition-colors">Proyectos</a>
-    <a href="../index.html#agencia" onclick="toggleMobileMenu()" class="text-2xl font-bold text-white hover:text-brand-orange transition-colors">Agencia</a>
-    <a href="../index.html#faq" onclick="toggleMobileMenu()" class="text-2xl font-bold text-white hover:text-brand-orange transition-colors">FAQ</a>
-    <a href="../index.html#contacto" onclick="toggleMobileMenu()" class="text-2xl font-bold text-white hover:text-brand-orange transition-colors">Contactar</a>
+    <a href="../index.html#proyectos" onclick="toggleMobileMenu()" class="text-2xl font-bold text-white hover:text-brand-orange transition-colors" data-i18n="nav_proyectos">Proyectos</a>
+    <a href="../index.html#agencia" onclick="toggleMobileMenu()" class="text-2xl font-bold text-white hover:text-brand-orange transition-colors" data-i18n="nav_agencia">Agencia</a>
+    <a href="../index.html#faq" onclick="toggleMobileMenu()" class="text-2xl font-bold text-white hover:text-brand-orange transition-colors" data-i18n="nav_faq">FAQ</a>
+    <a href="../index.html#contacto" onclick="toggleMobileMenu()" class="text-2xl font-bold text-white hover:text-brand-orange transition-colors" data-i18n="nav_contact">Contactar</a>
     <div class="flex items-center gap-5 mt-4">
         <button id="lang-btn-mobile" onclick="toggleLang()" class="text-sm font-bold tracking-widest uppercase text-gray-400 hover:text-brand-orange transition-colors">EN</button>
         <button onclick="toggleTheme()" class="flex items-center justify-center w-10 h-10 text-gray-400 hover:text-brand-orange transition-colors" aria-label="Cambiar tema">
@@ -365,8 +362,8 @@ function toggleMobileMenu(){var m=document.getElementById('mobile-menu');m.style
     <script>
         lucide.createIcons();
         function toggleTheme(){document.body.classList.toggle('light');localStorage.setItem('theme',document.body.classList.contains('light')?'light':'dark');}
-        function toggleLang(){const b=document.getElementById('lang-btn');const bm=document.getElementById('lang-btn-mobile');const t=b.textContent.trim()==='EN'?'ES':'EN';b.textContent=t;if(bm)bm.textContent=t;}
         if(localStorage.getItem('theme')==='light'){document.body.classList.add('light');}
     </script>
+<script src="../assets/js/menu-idioma.js" defer></script>
 </body>
 </html>

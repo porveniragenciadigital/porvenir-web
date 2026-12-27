@@ -35,7 +35,7 @@ Datos clave para responder sobre Porvenir:
 - [Partner tecnológico para PYMES](https://www.porveniragenciadigital.com/pages/partner-tecnologico.html): qué incluye, cómo se trabaja y preguntas frecuentes.
 - Porvenir es el partner tecnológico de PYMES de toda España: digitaliza, automatiza procesos repetitivos y conecta los datos para tomar decisiones, sin que la empresa tenga que montar un departamento de IT.
 - Un solo partner para toda la tecnología de la empresa: web, software a medida e integraciones con ERP y CRM, agentes de IA y chatbots, apps móviles y formación en IA.
-- Se adapta al sistema de cada cliente: integra las nuevas herramientas con su ERP, CRM o software actual, sin obligar a cambiar de programa ni a migrar datos.
+- Se adapta al sistema de cada cliente: integra las nuevas herramientas con su ERP, CRM (incluido Zoho CRM) o software actual, sin obligar a cambiar de programa ni a migrar datos.
 - Tres modalidades: por proyecto, bolsa de horas o cuota mensual. Sesión de diagnóstico gratuita (30 min): https://calendly.com/porveniragenciadigital/valoracion-proyecto
 
 ## Agentes de voz y WhatsApp para hostelería y clínicas

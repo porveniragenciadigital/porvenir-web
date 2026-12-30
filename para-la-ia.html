@@ -23,9 +23,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--fondo:#051024;--panel:#0a1d3d;--texto:#EBEFF5;--suave:#aab3c5;--naranja:#ff7a48;--enlace:#ff7a48;--borde:rgba(255,255,255,.1)}
-:root.light{--fondo:#fff;--panel:#EBEFF5;--texto:#051024;--suave:#525966;--enlace:#103778;--borde:#d1d9e6}
-body{margin:0;background:var(--fondo);color:var(--texto);font:16px/1.7 Montserrat,system-ui,sans-serif;overflow-wrap:anywhere;border-top:4px solid var(--naranja)}
+:root{--cuerpo:#9ca3af;--fondo:#051024;--panel:#0a1d3d;--texto:#EBEFF5;--suave:#aab3c5;--naranja:#ff7a48;--enlace:#ff7a48;--borde:rgba(255,255,255,.1)}
+:root.light{--cuerpo:#4b5563;--fondo:#fff;--panel:#EBEFF5;--texto:#051024;--suave:#525966;--enlace:#103778;--borde:#d1d9e6}
+body{margin:0;background:var(--fondo);color:var(--cuerpo);font:16px/1.7 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-wrap:anywhere;border-top:4px solid var(--naranja)}
 main,header,footer{max-width:48rem;margin:0 auto;padding:1.25rem}
 header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem;align-items:center;border-bottom:1px solid var(--borde);font-size:.85rem}
 .marca{display:flex;align-items:center;gap:12px;color:var(--texto);font-size:1.25rem;line-height:1.75rem;font-weight:700;letter-spacing:.1em;text-decoration:none}
@@ -40,7 +40,8 @@ h2::before{content:"";display:block;width:2.5rem;height:4px;border-radius:4px;ba
 h3{font-size:1.125rem;line-height:1.5;font-weight:700;margin:1.75rem 0 .25rem}
 a{color:var(--enlace);text-underline-offset:3px}
 li::marker{color:var(--naranja)}
-h1+p strong{font-weight:500}
+h1,h2,h3,strong{color:var(--texto)}
+h1+p strong{font-weight:400;color:inherit}
 footer{font-size:.82rem;color:var(--suave);border-top:1px solid var(--borde);margin-top:2rem}
 </style>
 <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.classList.add('light')}catch(e){}</script>

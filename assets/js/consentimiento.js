@@ -125,9 +125,13 @@
     aviso.querySelector('h2').textContent = t.titulo;
     aviso.querySelector('[data-texto]').textContent = t.texto + ' ';
     aviso.querySelector('a').textContent = t.politica;
-    aviso.querySelector('[data-elegir="rechazado"]').textContent = t.rechazar;
-    aviso.querySelector('[data-elegir="aceptado"]').textContent = t.aceptar;
-    botonesPie.forEach(function (b) { b.textContent = t.configurar; });
+    aviso.querySelector('[data-elegir="rechazado"]').innerHTML = t.rechazar + '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:inline-block;width:1.1em;height:1.1em;vertical-align:-.2em;margin-left:.45em"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+    aviso.querySelector('[data-elegir="aceptado"]').innerHTML = t.aceptar + '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:inline-block;width:1.1em;height:1.1em;vertical-align:-.2em;margin-left:.45em"><path d="M5 12l5 5L20 7"/></svg>';
+    botonesPie.forEach(function (b) {
+      // El botón relleno de la política de cookies lleva icono; los enlaces del pie, solo texto.
+      if (b.querySelector('.ico-cta')) b.querySelector('[data-texto-boton]').textContent = t.configurar;
+      else b.textContent = t.configurar;
+    });
   }
 
   function elegir(valor) {

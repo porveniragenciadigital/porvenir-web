@@ -443,24 +443,7 @@
             }
         }
 
-        /* ── Fondo: suelo en perspectiva + partículas ── */
-        .h3d-floor {
-            position: absolute; left: -30%; right: -30%; bottom: -8%; height: 62%;
-            transform: perspective(520px) rotateX(68deg);
-            transform-origin: 50% 100%;
-            -webkit-mask-image: radial-gradient(60% 80% at 50% 100%, #000 10%, transparent 72%);
-            mask-image: radial-gradient(60% 80% at 50% 100%, #000 10%, transparent 72%);
-            overflow: hidden; pointer-events: none;
-        }
-        .h3d-floor::before { /* la rejilla se desplaza con transform (compositor), no con background-position */
-            content: ''; position: absolute; inset: -64px 0 0 0;
-            background-image:
-                linear-gradient(rgba(255, 122, 72, .38) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(120, 160, 255, .22) 1px, transparent 1px);
-            background-size: 64px 64px;
-            animation: h3dFloor 5s linear infinite;
-        }
-        @keyframes h3dFloor { to { transform: translate3d(0, 64px, 0); } }
+        /* ── Fondo: partículas ── */
 
         .h3d-glow {
             position: absolute; width: 56vmin; height: 56vmin; border-radius: 50%;
@@ -833,7 +816,6 @@
         body.light .h3d-p strong { color: #051024; }
         body.light .h3d-social { background: #fff; color: #051024; border-color: #e2e8f0; }
         body.light .h3d-tags li { color: #4b5563; border-color: #e2e8f0; background: #fff; }
-        body.light .h3d-floor::before { background-image: linear-gradient(rgba(255, 122, 72, .35) 1px, transparent 1px), linear-gradient(90deg, rgba(16, 55, 120, .18) 1px, transparent 1px); }
         body.light .h3d-label span { color: #051024; text-shadow: none; }
         body.light .h3d-chip { background: rgba(255, 255, 255, .85); color: #051024; border-color: #e2e8f0; }
         body.light .h3d-hint { color: #6b7280; }
@@ -843,9 +825,9 @@
         @media (prefers-reduced-motion: reduce) {
             .h3d { height: auto; }
             .h3d-sticky { position: relative; height: auto; }
-            .h3d-card, .h3d-chip, .h3d-in, .h3d-floor, .h3d-hint span::after,
+            .h3d-card, .h3d-chip, .h3d-in, .h3d-hint span::after,
             .l-base .traces path, .wave i, .l-ai .head em { animation: none !important; }
-            .h3d-stage *, .h3d-stage *::before, .h3d-stage *::after, .h3d-floor::before { animation: none !important; }
+            .h3d-stage *, .h3d-stage *::before, .h3d-stage *::after { animation: none !important; }
             .h3d-hint, .h3d-progress { display: none; }
         }
     
@@ -889,7 +871,6 @@
         body.light .h3d-tag2d b { color: #d9531e; }
         body.light #h3d-link path { stroke: #0593a2; }
         body.light #h3d-link circle { fill: #ff7a48; }
-        body.light .h3d-floor::before { background-image: linear-gradient(rgba(5, 147, 162, .3) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 154, 118, .3) 1px, transparent 1px); }
 
         /* Contacto en claro: texto nítido, sin sombra oscura que lo emborrone */
         body.light #contacto .fade-in-up:first-child { text-shadow: none; }
@@ -1080,29 +1061,21 @@
         #fondo .f-luz { position: absolute; width: 95vmax; height: 95vmax; margin: -47.5vmax 0 0 -47.5vmax; border-radius: 50%; will-change: transform; transition: transform .6s ease-out; }
         #fondo .f-azul { left: 80%; top: 42%; background: radial-gradient(circle, rgba(16,55,120,.6), transparent 62%); transform: translate3d(calc(var(--a, 0) * -38vw), calc(var(--b, 0) * 14vh), 0); }
         #fondo .f-naranja { left: 86%; top: 76%; width: 70vmax; height: 70vmax; margin: -35vmax 0 0 -35vmax; background: radial-gradient(circle, rgba(255,122,72,.14), transparent 62%); transform: translate3d(calc(var(--a, 0) * -62vw), calc(var(--b, 0) * -26vh), 0); }
-        #fondo .h3d-floor { bottom: 0; height: 100%; transform: perspective(900px) rotateX(66deg); opacity: .7; transition: opacity .8s ease; }
-        #fondo.lejos .h3d-floor { opacity: 0; }
-        #fondo.lejos .h3d-floor::before { animation-play-state: paused; }
         .f-polvo { position: absolute; inset: 0; }
         .f-polvo i { position: absolute; border-radius: 50%; background: var(--brand-orange); width: var(--s); height: var(--s); left: var(--x); top: var(--y); opacity: var(--o); box-shadow: 0 0 calc(var(--s) * 4) rgba(255,122,72,.8); animation: fPolvo var(--t) ease-in-out var(--d) infinite alternate; }
         @keyframes fPolvo { to { transform: translate3d(18px, -70px, 0); } }
         header#inicio.h3d { background: none; }
-        header#inicio .h3d-floor { display: none; }
         #ley.ley-aviso, #testimonios, #agencia { background: transparent !important; }
         #ley, #contacto { border-color: transparent !important; }
         body > footer, footer.bg-brand-darkest { background: rgba(5,16,36,.72) !important; }
         body:not(.light) :is(.glass-card, .crono, .escena) { background: linear-gradient(160deg, rgba(24,48,96,.6), rgba(8,20,44,.78)); box-shadow: 0 34px 60px -34px rgba(0,0,0,.85), 0 2px 10px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.09); }
         body:not(.light) :is(.glass-card, .crono, .escena):not([class*="border-brand-orange"]) { border-color: rgba(255,255,255,.1); }
         body:not(.light) .glass-card:hover, body:not(.light) .escena:hover { border-color: rgba(255,122,72,.7); box-shadow: 0 40px 70px -32px rgba(0,0,0,.9), 0 0 40px -14px rgba(255,122,72,.35), inset 0 1px 0 rgba(255,255,255,.12); }
-        body:not(.light) #fondo .h3d-floor::before { background-image: linear-gradient(rgba(255,122,72,.18) 1px, transparent 1px), linear-gradient(90deg, rgba(120,160,255,.24) 1px, transparent 1px); }
         /* ── Tema claro: blanco y tintes de la paleta (azul #103778, turquesa #0593a2, naranja #ff7a48) ── */
         body.light { color: #0a1d3d !important; }
         body.light #fondo { background: linear-gradient(180deg, #ffffff 0%, #f1f6fd 45%, #eefafb 75%, #fff6f2 100%); }
         body.light #fondo .f-azul { background: radial-gradient(circle, rgba(5,147,162,.2), rgba(16,55,120,.09) 38%, transparent 64%); }
         body.light #fondo .f-naranja { width: 85vmax; height: 85vmax; margin: -42.5vmax 0 0 -42.5vmax; background: radial-gradient(circle, rgba(255,122,72,.26), rgba(255,122,72,.07) 40%, transparent 64%); }
-        body.light #fondo .h3d-floor { opacity: .7; }
-        body.light #fondo.lejos .h3d-floor { opacity: 0; }
-        body.light #fondo .h3d-floor::before { background-image: linear-gradient(rgba(5,147,162,.26) 1px, transparent 1px), linear-gradient(90deg, rgba(16,55,120,.16) 1px, transparent 1px); }
         body.light #fondo .f-polvo { opacity: .8; }
         body.light #fondo .f-polvo i:nth-child(3n) { background: #0593a2; box-shadow: 0 0 8px rgba(5,147,162,.6); }
         body.light header#inicio, body.light #testimonios { background: transparent !important; }
@@ -1204,18 +1177,16 @@
         @media (max-width: 1023px) {
             .h3d-p, main :is([data-i18n="srv_p"], [data-i18n-html="ley_p"], [data-i18n="ley_p"], [data-i18n="calc_p"], [data-i18n="esc_hueco"], [data-i18n="proj_p"], [data-i18n-html="proj_p"], [data-i18n="faq_p"]) { text-align: left !important; }
         }
-        @media (max-width: 1023px) { #fondo .h3d-floor { height: 70%; } }
-        @media (prefers-reduced-motion: reduce) { .f-polvo i, #fondo .h3d-floor::before { animation: none; } #fondo .f-luz { transition: none; } }
+        @media (prefers-reduced-motion: reduce) { .f-polvo i { animation: none; } #fondo .f-luz { transition: none; } }
     </style>
     <link rel="stylesheet" href="assets/css/contraste.css">
 </head>
 
 <body class="antialiased relative overflow-x-hidden selection:bg-brand-orange selection:text-white">
 
-    <!-- Fondo continuo de la portada: luces, suelo en perspectiva y partículas del hero -->
+    <!-- Fondo continuo de la portada: luces y partículas del hero -->
     <div id="fondo" aria-hidden="true">
         <i class="f-luz f-azul"></i><i class="f-luz f-naranja"></i>
-        <div class="h3d-floor"></div>
         <div class="f-polvo" id="f-polvo"></div>
     </div>
 
@@ -1330,7 +1301,6 @@
             <div class="h3d-sticky">
 
                 <div class="h3d-glow" aria-hidden="true"></div>
-                <div class="h3d-floor" aria-hidden="true"></div>
                 <div class="h3d-dust" id="h3d-dust" aria-hidden="true"></div>
 
                 <div class="h3d-copy">

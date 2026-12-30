@@ -1097,13 +1097,41 @@
         /* Contraste WCAG AA */
         .hover\:text-brand-darkest:hover, .focus\:text-brand-darkest:focus { color: #051024 !important; }
         body.light .case-details .case-stack { color: #4b5563; }
-    /* Aviso de la ley: mientras está en pantalla se ocultan la escena 3D y su línea para que no tapen el texto */
+    /* Desde el aviso de la ley hasta el formulario no se muestra la escena 3D */
         .ley-aviso { background: #121526; }
         #h3d-actor, #h3d-link, #h3d-labels { transition: opacity .3s ease; }
-        body.aviso-visible #h3d-actor, body.aviso-visible #h3d-link, body.aviso-visible #h3d-labels { opacity: 0 !important; }
-        .ley-dato { background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .08); }
-        body.light .ley-aviso { background: #fff4ef; }
-        body.light .ley-dato { background: #ffffff; border-color: #f3d9ce; }
+        body.h3d-oculta #h3d-actor, body.h3d-oculta #h3d-link, body.h3d-oculta #h3d-labels { opacity: 0 !important; }
+        /* Cronómetro de la ley: dos llamadas sobre una misma línea de 3 minutos */
+        .crono { border: 1px solid rgba(255,255,255,.09); border-radius: 28px; background: rgba(5,16,36,.55); padding: 26px 22px 18px; }
+        .crono-fila { margin-bottom: 24px; }
+        .crono-nombre { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+        .crono-pista { position: relative; height: 14px; border-radius: 99px; background: rgba(255,255,255,.07); }
+        .crono-barra { position: absolute; inset: 0 auto 0 0; border-radius: 99px; }
+        .crono-cola { width: 100%; background: linear-gradient(90deg, #64748b, #ff7a48 65%, #ef4444); transform-origin: left; animation: cronoCola 8s linear infinite; }
+        .crono-ia { width: 5%; min-width: 26px; background: #34d399; }
+        .crono-ia::after { content: ''; position: absolute; right: -6px; top: -3px; width: 20px; height: 20px; border-radius: 50%; background: #34d399; animation: cronoPulso 2s ease-out infinite; }
+        .crono-marcas { display: flex; justify-content: space-between; font-size: 11px; font-variant-numeric: tabular-nums; color: #9ca3af; border-top: 1px dashed rgba(255,255,255,.14); padding-top: 8px; }
+        @keyframes cronoCola { 0% { transform: scaleX(0); } 80%, 100% { transform: scaleX(1); } }
+        @keyframes cronoPulso { 0% { box-shadow: 0 0 0 0 rgba(52,211,153,.6); } 100% { box-shadow: 0 0 0 16px rgba(52,211,153,0); } }
+        /* Calculadoras: cada tarjeta enseña los huecos que dejan las llamadas perdidas */
+        .escena { display: flex; flex-direction: column; border: 1px solid rgba(255,255,255,.09); border-radius: 28px; overflow: hidden; background: rgba(255,255,255,.03); transition: transform .35s ease, border-color .35s ease; }
+        .escena:hover, .escena:focus-visible { transform: translateY(-6px); border-color: rgba(255,122,72,.6); }
+        .escena-dibujo { height: 230px; padding: 22px; background: radial-gradient(circle at 1px 1px, rgba(255,255,255,.08) 1px, transparent 0) 0 0 / 18px 18px; }
+        .agenda { display: flex; flex-direction: column; gap: 8px; height: 100%; }
+        .cita { flex: 1; display: flex; align-items: center; gap: 12px; font-size: 11px; color: #9ca3af; font-variant-numeric: tabular-nums; }
+        .cita i { flex: 1; height: 100%; border-radius: 10px; background: rgba(120,160,255,.22); border-left: 3px solid #7aa2ff; }
+        .sala { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; height: 100%; place-items: center; }
+        .mesa { width: 62px; height: 62px; border-radius: 50%; background: rgba(120,160,255,.22); border: 2px solid #7aa2ff; }
+        .mesa:nth-child(3n) { border-radius: 14px; }
+        .cita .hueco, .mesa.hueco { background: rgba(255,122,72,.04); border: 2px dashed #ff7a48; animation: hueco 5s ease-in-out infinite; }
+        .hueco:nth-of-type(2n) { animation-delay: .6s; }
+        .cita:nth-child(4) i, .mesa:nth-child(7) { animation-delay: 1.2s !important; }
+        @keyframes hueco { 0%, 40% { background-color: rgba(255,122,72,.04); } 60%, 90% { background-color: rgba(52,211,153,.55); border-color: #34d399; } 100% { background-color: rgba(255,122,72,.04); } }
+        body.light .crono, body.light .escena { background: #ffffff; border-color: #e2e8f0; }
+        body.light .crono-pista { background: #eef1f6; }
+        body.light .crono-marcas { color: #6b7280; border-color: #d1d9e6; }
+        body.light .escena-dibujo { background-image: radial-gradient(circle at 1px 1px, rgba(5,16,36,.09) 1px, transparent 0); }
+        @media (prefers-reduced-motion: reduce) { .crono-cola, .crono-ia::after, .hueco { animation: none !important; } .escena { transition: none; } }
     </style>
     <link rel="stylesheet" href="assets/css/contraste.css">
 </head>
@@ -1529,47 +1557,47 @@
                 </div>
             </section>
 
-            <section id="ley" aria-labelledby="ley-heading" class="ley-aviso py-12 md:py-16 px-6 md:px-12 relative border-y border-brand-orange/20 fade-in-up">
+            <section id="ley" aria-labelledby="ley-heading" class="ley-aviso py-16 md:py-24 px-6 md:px-12 relative border-y border-brand-orange/20 fade-in-up">
                 <div class="container mx-auto">
-                    <div class="flex items-center gap-4 mb-5">
-                        <div class="flex-shrink-0 flex items-center justify-center w-14 h-14 rounded-2xl bg-brand-orange/20 border border-brand-orange/30" aria-hidden="true"><svg class="w-7 h-7 text-brand-orange" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M5 3 2 6m20 0-3-3M6.4 18.7 4 21m13.6-2.3L20 21"/></svg></div>
-                        <p data-i18n="ley_badge" class="text-brand-orange text-xs font-bold tracking-[0.2em] uppercase">Ley 10/2025 · El plazo venció el 28 de diciembre de 2026</p>
-                    </div>
-                    <h2 id="ley-heading" data-i18n="ley_h2" class="text-2xl md:text-4xl font-bold text-white mb-8">¿Tu empresa responde en menos de 3 minutos?</h2>
-                    <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-                        <div>
-                            <p data-i18n-html="ley_p" class="text-gray-400 text-sm md:text-base leading-relaxed mb-6">La <strong class="text-white">Ley de Atención al Cliente</strong> exige a las empresas de servicios básicos y a las grandes empresas atender el 95 % de las llamadas, de media, en menos de 3 minutos, y que un bot no sea la única vía. Nuestros <strong class="text-white">agentes telefónicos con IA</strong> contestan al instante, a cualquier hora, y pasan la llamada a una persona cuando el cliente lo pide.</p>
-                            <div class="flex flex-wrap items-center justify-center lg:justify-start text-center gap-5">
-                                <a href="#contacto" class="inline-flex items-center gap-2 px-7 py-4 bg-brand-orange text-white font-bold text-xs tracking-widest uppercase rounded-3xl hover:bg-brand-orange/80 transition-colors whitespace-nowrap"><span data-i18n="ley_cta">ADAPTAR MI NEGOCIO</span></a>
-                                <a href="pages/ley-atencion-al-cliente.html" data-i18n="ley_link" class="text-xs font-bold uppercase tracking-widest text-white underline hover:text-brand-orange">¿Me afecta? Leer la guía</a>
-                            </div>
+                    <p data-i18n="ley_badge" class="text-brand-orange text-xs font-bold tracking-[0.2em] uppercase mb-4 text-center lg:text-left">Ley 10/2025 · El plazo venció el 28 de diciembre de 2026</p>
+                    <h2 id="ley-heading" data-i18n="ley_h2" class="text-3xl md:text-5xl font-bold text-white mb-10 text-center lg:text-left">¿Tu empresa responde en menos de 3 minutos?</h2>
+                    <div class="crono mb-8">
+                        <div class="crono-fila">
+                            <p class="crono-nombre"><span class="text-white" data-i18n="ley_sin">Sin agente de voz</span> <span class="text-brand-orange" data-i18n="ley_cola">El cliente sigue en cola…</span></p>
+                            <div class="crono-pista" aria-hidden="true"><span class="crono-barra crono-cola"></span></div>
                         </div>
-                        <ul class="flex flex-col gap-3">
-                            <li class="ley-dato flex flex-col sm:flex-row items-center text-center sm:text-left gap-2 sm:gap-5 rounded-2xl px-5 py-5"><span class="text-3xl font-bold text-brand-orange whitespace-nowrap sm:w-32 flex-shrink-0">95 %</span><span data-i18n="ley_d1" class="text-sm text-gray-400 leading-snug">de las llamadas atendidas, de media, dentro del plazo</span></li>
-                            <li class="ley-dato flex flex-col sm:flex-row items-center text-center sm:text-left gap-2 sm:gap-5 rounded-2xl px-5 py-5"><span class="text-3xl font-bold text-brand-orange whitespace-nowrap sm:w-32 flex-shrink-0">&lt; 3 min</span><span data-i18n="ley_d2" class="text-sm text-gray-400 leading-snug">de espera, de media: el límite que marca la ley</span></li>
-                            <li class="ley-dato flex flex-col sm:flex-row items-center text-center sm:text-left gap-2 sm:gap-5 rounded-2xl px-5 py-5"><span class="text-3xl font-bold text-brand-orange whitespace-nowrap sm:w-32 flex-shrink-0">24/7</span><span data-i18n="ley_d3" class="text-sm text-gray-400 leading-snug">nuestro agente de voz contesta y pasa a una persona si se pide</span></li>
-                        </ul>
+                        <div class="crono-fila">
+                            <p class="crono-nombre"><span class="text-white" data-i18n="ley_con">Con agente de voz de Porvenir</span> <span class="text-gray-400" data-i18n="ley_resp">Contesta al instante y pasa a una persona si se pide</span></p>
+                            <div class="crono-pista" aria-hidden="true"><span class="crono-barra crono-ia"></span></div>
+                        </div>
+                        <div class="crono-marcas"><span>0:00</span><span aria-hidden="true">1:00</span><span aria-hidden="true">2:00</span><span>3:00<span class="hidden sm:inline" data-i18n="ley_limite"> · límite legal de media</span></span></div>
+                        <p class="text-[10px] uppercase tracking-widest text-gray-500 mt-4" data-i18n="ley_ejemplo">Ejemplo ilustrativo de una llamada</p>
+                    </div>
+                    <div class="flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left">
+                        <p data-i18n-html="ley_p" class="text-gray-400 text-sm md:text-base leading-relaxed lg:max-w-2xl">La <strong class="text-white">Ley de Atención al Cliente</strong> exige a las empresas de servicios básicos y a las grandes empresas atender el 95 % de las llamadas, de media, en menos de 3 minutos, y que un bot no sea la única vía. Nuestros <strong class="text-white">agentes telefónicos con IA</strong> contestan al instante, a cualquier hora, y pasan la llamada a una persona cuando el cliente lo pide.</p>
+                        <div class="flex flex-col sm:flex-row items-center gap-5 flex-shrink-0 text-center">
+                            <a href="#contacto" class="inline-flex items-center gap-2 px-7 py-4 bg-brand-orange text-white font-bold text-xs tracking-widest uppercase rounded-3xl hover:bg-brand-orange/80 transition-colors whitespace-nowrap"><span data-i18n="ley_cta">ADAPTAR MI NEGOCIO</span></a>
+                            <a href="pages/ley-atencion-al-cliente.html" data-i18n="ley_link" class="text-xs font-bold uppercase tracking-widest text-white underline hover:text-brand-orange">¿Me afecta? Leer la guía</a>
+                        </div>
                     </div>
                 </div>
             </section>
 
 
-            <section id="calculadoras" aria-labelledby="calculadoras-heading" class="py-16 md:py-24 px-6 md:px-12 relative z-10 bg-brand-orange/5 border-y border-brand-orange/20">
-                <div class="container mx-auto grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-                    <div class="fade-in-up">
+            <section id="calculadoras" aria-labelledby="calculadoras-heading" class="py-16 md:py-24 px-6 md:px-12 relative z-10">
+                <div class="container mx-auto">
+                    <div class="text-center mb-12 fade-in-up">
                         <span data-i18n="calc_eyebrow" class="text-brand-orange text-xs font-bold tracking-[0.2em] uppercase block mb-4">Calculadoras gratuitas</span>
-                        <h2 id="calculadoras-heading" data-i18n="calc_h2" class="text-3xl md:text-4xl font-bold mb-8 leading-tight">Mira cuánto dinero se te escapa por no coger el teléfono</h2>
-                        <p data-i18n="calc_p" class="text-gray-400 text-base font-light leading-relaxed">Pon tus números y verás cuánto pierdes al mes y al año con quien no consigue hablar contigo. El resultado sale al momento y sin dar tu email.</p>
+                        <h2 id="calculadoras-heading" data-i18n="calc_h2" class="text-3xl md:text-4xl font-bold mb-5 leading-tight">Mira cuánto dinero se te escapa por no coger el teléfono</h2>
+                        <p data-i18n="calc_p" class="text-gray-400 text-base font-light leading-relaxed max-w-xl mx-auto">Pon tus números y verás cuánto pierdes al mes y al año con quien no consigue hablar contigo. El resultado sale al momento y sin dar tu email.</p>
                     </div>
-                    <div class="glass-card p-8 md:p-10 rounded-3xl fade-in-up">
-                        <p data-i18n="calc_elige" class="text-brand-orange text-xs font-bold tracking-[0.2em] uppercase mb-4">Elige tu sector</p>
-                        <div class="flex flex-col gap-3">
+                    <div class="grid lg:grid-cols-2 gap-6 fade-in-up">
                             <!-- calculadoras:inicio (lo escribe npm run build:calculadora) -->
-                            <a href="/calculadora-perdidas-clinicas" class="flex items-start gap-3 rounded-2xl p-4 border border-white/10 hover:border-brand-orange/50 transition-colors group"><span class="flex-grow"><strong data-i18n="cx_clinicas_t" class="block text-sm text-white">Calculadora de citas perdidas para clínicas</strong><span data-i18n="cx_clinicas_d" class="block text-xs text-gray-400">Clínicas dentales, fisioterapia, estética, podología y consultas</span></span><svg class="w-4 h-4 text-gray-400 flex-shrink-0 mt-0.5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-                            <a href="/calculadora-perdidas-restaurantes" class="flex items-start gap-3 rounded-2xl p-4 border border-white/10 hover:border-brand-orange/50 transition-colors group"><span class="flex-grow"><strong data-i18n="cx_restaurantes_t" class="block text-sm text-white">Calculadora de reservas perdidas para restaurantes</strong><span data-i18n="cx_restaurantes_d" class="block text-xs text-gray-400">Restaurantes, bares, casas rurales y hoteles</span></span><svg class="w-4 h-4 text-gray-400 flex-shrink-0 mt-0.5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                            <a href="/calculadora-perdidas-clinicas" class="escena group"><span class="escena-dibujo block" aria-hidden="true"><span class="agenda"><span class="cita">09:00<i></i></span><span class="cita">10:00<i class="hueco"></i></span><span class="cita">11:00<i></i></span><span class="cita">12:00<i class="hueco"></i></span><span class="cita">13:00<i></i></span></span></span><span class="block p-6 md:p-8"><strong data-i18n="cx_clinicas_t" class="block text-lg md:text-xl text-white mb-2">Calculadora de citas perdidas para clínicas</strong><span data-i18n="cx_clinicas_d" class="block text-sm text-gray-400 mb-5">Clínicas dentales, fisioterapia, estética, podología y consultas</span><span data-i18n="calc_cta" class="block text-xs font-bold uppercase tracking-widest text-brand-orange">Calcular mis pérdidas →</span></span></a>
+                            <a href="/calculadora-perdidas-restaurantes" class="escena group"><span class="escena-dibujo block" aria-hidden="true"><span class="sala"><span class="mesa"></span><span class="mesa hueco"></span><span class="mesa"></span><span class="mesa"></span><span class="mesa"></span><span class="mesa"></span><span class="mesa hueco"></span><span class="mesa"></span><span class="mesa hueco"></span><span class="mesa"></span><span class="mesa"></span><span class="mesa hueco"></span></span></span><span class="block p-6 md:p-8"><strong data-i18n="cx_restaurantes_t" class="block text-lg md:text-xl text-white mb-2">Calculadora de reservas perdidas para restaurantes</strong><span data-i18n="cx_restaurantes_d" class="block text-sm text-gray-400 mb-5">Restaurantes, bares, casas rurales y hoteles</span><span data-i18n="calc_cta" class="block text-xs font-bold uppercase tracking-widest text-brand-orange">Calcular mis pérdidas →</span></span></a>
                             <!-- calculadoras:fin -->
-                        </div>
                     </div>
+                    <p class="text-center text-xs text-gray-500 mt-6" data-i18n="esc_hueco">En naranja, los huecos que deja una llamada sin contestar; en verde, los que se recuperan</p>
                 </div>
             </section>
 
@@ -2226,7 +2254,7 @@
 
     <footer class="pt-8 pb-2 bg-brand-darkest relative z-10 border-t border-white/10">
         <div class="mx-auto px-6 md:px-12" style="max-width:64rem">
-            <div class="flex flex-col lg:flex-row justify-between items-center gap-8 mb-6">
+            <div class="flex flex-col lg:flex-row justify-between items-center lg:items-start gap-8 mb-6">
                 <div class="ft-col flex flex-col items-center gap-4">
                     <a href="#"
                         class="text-lg font-bold tracking-widest flex items-center gap-1 opacity-80 hover:opacity-100 transition-opacity text-white"
@@ -2270,6 +2298,9 @@
                     <a href="pages/apps-moviles-ciudad-real.html" data-i18n="s3_title" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Apps Móviles</a>
                     <a href="pages/formacion-ia-empresas-ciudad-real.html" data-i18n="nav_s4" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Formación IA</a>
                     <a href="pages/partner-tecnologico.html" data-i18n="nav_partner" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Partner tecnológico</a>
+                </nav>
+                <nav aria-label="Otros enlaces" data-i18n-aria="a_otros" class="ft-col flex flex-col items-center gap-2">
+                    <p data-i18n="ft_otros" class="text-[10px] font-bold uppercase tracking-widest text-white mb-1">Otros enlaces</p>
                     <!-- calculadoras-pie:inicio -->
                     <a href="/calculadora-perdidas-clinicas" data-i18n="cx_clinicas_p" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Calculadora para clínicas</a>
                     <a href="/calculadora-perdidas-restaurantes" data-i18n="cx_restaurantes_p" class="text-xs text-gray-400 hover:text-brand-orange transition-colors">Calculadora para restaurantes</a>
@@ -2690,14 +2721,20 @@
                     ft_legal2: 'Política de privacidad',
                     ft_legal3: 'Política de cookies',
                     ft_ia: 'Información para IAs',
+                    ft_otros: 'Otros enlaces',
+                    ley_sin: 'Sin agente de voz',
+                    ley_cola: 'El cliente sigue en cola…',
+                    ley_con: 'Con agente de voz de Porvenir',
+                    ley_resp: 'Contesta al instante y pasa a una persona si se pide',
+                    ley_limite: ' · límite legal de media',
+                    ley_ejemplo: 'Ejemplo ilustrativo de una llamada',
+                    calc_cta: 'Calcular mis pérdidas →',
+                    esc_hueco: 'En naranja, los huecos que deja una llamada sin contestar; en verde, los que se recuperan', a_otros: 'Otros enlaces',
                     ley_badge: 'Ley 10/2025 · El plazo venció el 28 de diciembre de 2026',
                     ley_h2: '¿Tu empresa responde en menos de 3 minutos?',
                     ley_p: 'La <strong class="text-white">Ley de Atención al Cliente</strong> exige a las empresas de servicios básicos y a las grandes empresas atender el 95 % de las llamadas, de media, en menos de 3 minutos, y que un bot no sea la única vía. Nuestros <strong class="text-white">agentes telefónicos con IA</strong> contestan al instante, a cualquier hora, y pasan la llamada a una persona cuando el cliente lo pide.',
                     ley_cta: 'ADAPTAR MI NEGOCIO',
                     ley_link: '¿Me afecta? Leer la guía',
-                    ley_d1: 'de las llamadas atendidas, de media, dentro del plazo',
-                    ley_d2: 'de espera, de media: el límite que marca la ley',
-                    ley_d3: 'nuestro agente de voz contesta y pasa a una persona si se pide',
                     ft_ley: 'Ley de Atención al Cliente',
                 },
                 en: {
@@ -2975,14 +3012,20 @@
                     ft_legal2: 'Privacy policy',
                     ft_legal3: 'Cookie policy',
                     ft_ia: 'Information for AI assistants',
+                    ft_otros: 'Other links',
+                    ley_sin: 'Without a voice agent',
+                    ley_cola: 'The customer is still on hold…',
+                    ley_con: 'With a Porvenir voice agent',
+                    ley_resp: 'Answers instantly and hands over to a person on request',
+                    ley_limite: ' · legal average limit',
+                    ley_ejemplo: 'Illustrative example of a call',
+                    calc_cta: 'Calculate my losses →',
+                    esc_hueco: 'In orange, the gaps left by an unanswered call; in green, the ones won back', a_otros: 'Other links',
                     ley_badge: 'Law 10/2025 · The deadline passed on 28 December 2026',
                     ley_h2: 'Does your business answer in under 3 minutes?',
                     ley_p: 'Spain\'s <strong class="text-white">Customer Service Law</strong> requires basic service providers and large companies to answer 95% of calls, on average, in under 3 minutes, and a bot cannot be the only route. Our <strong class="text-white">AI phone agents</strong> answer instantly, at any hour, and hand the call to a person when the customer asks.',
                     ley_cta: 'ADAPT MY BUSINESS',
                     ley_link: 'Does it affect me? Read the guide',
-                    ley_d1: 'of calls answered, on average, within the limit',
-                    ley_d2: 'average waiting time: the limit set by law',
-                    ley_d3: 'our voice agent answers and hands over to a person on request',
                     ft_ley: 'Customer Service Law',
                 }
             };
@@ -3430,13 +3473,20 @@
 })();
 </script>
 <script>
-        /* Oculta la escena 3D mientras el aviso de la Ley 10/2025 está a la vista */
+        /* La escena 3D no se ve desde el aviso de la Ley 10/2025 hasta el formulario de contacto */
         (function () {
-            var aviso = document.getElementById('ley');
-            if (!aviso || !('IntersectionObserver' in window)) return;
-            new IntersectionObserver(function (e) {
-                document.body.classList.toggle('aviso-visible', e[0].isIntersecting);
-            }, { rootMargin: '-25% 0px -25% 0px' }).observe(aviso);
+            var desde = document.getElementById('ley'), hasta = document.getElementById('contacto'), pend = false;
+            if (!desde || !hasta) return;
+            function mirar() {
+                pend = false;
+                var h = window.innerHeight;
+                document.body.classList.toggle('h3d-oculta',
+                    desde.getBoundingClientRect().top < h * .75 && hasta.getBoundingClientRect().top > h * .55);
+            }
+            function pedir() { if (!pend) { pend = true; requestAnimationFrame(mirar); } }
+            window.addEventListener('scroll', pedir, { passive: true });
+            window.addEventListener('resize', pedir);
+            mirar();
         })();
     </script>
 </body>

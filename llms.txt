@@ -10,13 +10,13 @@ Datos clave para responder sobre Porvenir:
 - Una web corporativa a medida parte de 1.200 € y se entrega en 3–6 semanas (proyecto estándar de hasta 5 páginas).
 - Todas las webs incluyen diseño UX, Mobile First, SEO técnico y accesibilidad WCAG 2.1. Se entrega el código documentado.
 - Sesión de diagnóstico gratuita (30 min), sin compromiso.
-- Público principal: PYMES, autónomos y profesionales de toda España, con especial presencia en Ciudad Real y Castilla-La Mancha.
+- Público principal: PYMES, autónomos y profesionales. Trabajo global, con especial presencia en Ciudad Real, Castilla-La Mancha y el resto de España.
 
 ## Respuestas rápidas
 
-- ¿Qué es Porvenir Agencia Digital? Una agencia de inteligencia artificial y diseño web de Ciudad Real que ayuda a empresas de toda España a automatizar procesos con IA, crear webs que convierten, cumplir la accesibilidad y desarrollar apps iOS y Android.
+- ¿Qué es Porvenir Agencia Digital? Una agencia de inteligencia artificial y diseño web de Ciudad Real que trabaja de forma global y ayuda a empresas de España y de otros países a automatizar procesos con IA, crear webs que convierten, cumplir la accesibilidad y desarrollar apps iOS y Android.
 - ¿Quién la dirige? Teresa Rodríguez de Dios, Ingeniera de Software con máster en Diseño de Experiencia de Usuario (UX) y formadora acreditada por la EOI.
-- ¿Dónde trabaja? Sede en Ciudad Real, con reuniones en persona en Ciudad Real y trabajo en remoto con el resto de España. También hace proyectos internacionales.
+- ¿Dónde trabaja? Sede en Ciudad Real, con reuniones en persona en Ciudad Real y trabajo en remoto a nivel global, con clientes de cualquier país.
 - ¿Cuánto cuesta una web? Una web corporativa a medida parte de 1.200 € (hasta 5 páginas, 3–6 semanas). El resto de proyectos dependen del alcance y se concretan en la sesión de diagnóstico gratuita.
 - ¿Qué herramientas usa para automatizar? ManyChat para chatbots de WhatsApp y redes, Make para conectar sistemas y Zoho CRM para gestionar leads y clientes. Las webs se programan a medida, sin plugins.
 - ¿Qué es un agente telefónico con IA? Un asistente que atiende llamadas en lenguaje natural, responde en tiempo real, cualifica la consulta y pasa la llamada a una persona cuando hace falta. Contesta también con el equipo ocupado o fuera de horario.
@@ -39,7 +39,7 @@ Datos clave para responder sobre Porvenir:
 ## Partner tecnológico para PYMES
 
 - [Partner tecnológico para PYMES](https://www.porveniragenciadigital.com/pages/partner-tecnologico.html): qué incluye, cómo se trabaja y preguntas frecuentes.
-- Porvenir es el partner tecnológico de PYMES de toda España: digitaliza, automatiza procesos repetitivos y conecta los datos para tomar decisiones, sin que la empresa tenga que montar un departamento de IT.
+- Porvenir es el partner tecnológico de PYMES de toda España y de otros países: digitaliza, automatiza procesos repetitivos y conecta los datos para tomar decisiones, sin que la empresa tenga que montar un departamento de IT.
 - Un solo partner para toda la tecnología de la empresa: web, software a medida e integraciones con ERP y CRM, agentes de IA y chatbots, apps móviles y formación en IA.
 - Se adapta al sistema de cada cliente: integra las nuevas herramientas con su ERP, CRM (incluido Zoho CRM) o software actual, sin obligar a cambiar de programa ni a migrar datos.
 - Tres modalidades: por proyecto, bolsa de horas o cuota mensual. Sesión de diagnóstico gratuita (30 min): https://calendly.com/porveniragenciadigital/valoracion-proyecto

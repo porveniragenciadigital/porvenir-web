@@ -1117,11 +1117,11 @@
         .escena { display: flex; flex-direction: column; border: 1px solid rgba(255,255,255,.09); border-radius: 28px; overflow: hidden; background: rgba(255,255,255,.03); transition: transform .35s ease, border-color .35s ease; }
         .escena:hover, .escena:focus-visible { transform: translateY(-6px); border-color: rgba(255,122,72,.6); }
         .escena-dibujo { height: 230px; padding: 22px; background: radial-gradient(circle at 1px 1px, rgba(255,255,255,.08) 1px, transparent 0) 0 0 / 18px 18px; }
-        .agenda { display: flex; flex-direction: column; gap: 8px; height: 100%; }
-        .cita { flex: 1; display: flex; align-items: center; gap: 12px; font-size: 11px; color: #9ca3af; font-variant-numeric: tabular-nums; }
+        .agenda { display: flex; flex-direction: column; gap: 8px; height: 186px; }
+        .cita { flex: 1; min-height: 0; display: flex; align-items: center; gap: 12px; font-size: 11px; color: #9ca3af; font-variant-numeric: tabular-nums; }
         .cita i { flex: 1; height: 100%; border-radius: 10px; background: rgba(120,160,255,.22); border-left: 3px solid #7aa2ff; }
-        .sala { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; height: 100%; place-items: center; }
-        .mesa { width: 62px; height: 62px; border-radius: 50%; background: rgba(120,160,255,.22); border: 2px solid #7aa2ff; }
+        .sala { display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(3, 54px); gap: 12px; height: 186px; justify-items: center; }
+        .mesa { width: 54px; height: 54px; border-radius: 50%; background: rgba(120,160,255,.22); border: 2px solid #7aa2ff; }
         .mesa:nth-child(3n) { border-radius: 14px; }
         .cita .hueco, .mesa.hueco { background: rgba(255,122,72,.04); border: 2px dashed #ff7a48; animation: hueco 5s ease-in-out infinite; }
         .hueco:nth-of-type(2n) { animation-delay: .6s; }
@@ -1559,8 +1559,13 @@
 
             <section id="ley" aria-labelledby="ley-heading" class="ley-aviso py-16 md:py-24 px-6 md:px-12 relative border-y border-brand-orange/20 fade-in-up">
                 <div class="container mx-auto">
-                    <p data-i18n="ley_badge" class="text-brand-orange text-xs font-bold tracking-[0.2em] uppercase mb-4 text-center lg:text-left">Ley 10/2025 · El plazo venció el 28 de diciembre de 2026</p>
-                    <h2 id="ley-heading" data-i18n="ley_h2" class="text-3xl md:text-5xl font-bold text-white mb-10 text-center lg:text-left">¿Tu empresa responde en menos de 3 minutos?</h2>
+                    <div class="grid lg:grid-cols-2 gap-6 lg:gap-16 items-end mb-10 text-center lg:text-left">
+                        <div>
+                            <p data-i18n="ley_badge" class="text-brand-orange text-xs font-bold tracking-[0.2em] uppercase mb-4 text-center lg:text-left">Ley 10/2025 · El plazo venció el 28 de diciembre de 2026</p>
+                            <h2 style="text-wrap:balance" id="ley-heading" data-i18n="ley_h2" class="text-3xl md:text-4xl font-bold text-white mb-0 text-center lg:text-left">¿Tu empresa responde en menos de 3 minutos?</h2>
+                        </div>
+                        <p data-i18n-html="ley_p" class="text-gray-400 text-sm md:text-base leading-relaxed">La <strong class="text-white">Ley de Atención al Cliente</strong> exige a las empresas de servicios básicos y a las grandes empresas atender el 95 % de las llamadas, de media, en menos de 3 minutos, y que un bot no sea la única vía. Nuestros <strong class="text-white">agentes telefónicos con IA</strong> contestan al instante, a cualquier hora, y pasan la llamada a una persona cuando el cliente lo pide.</p>
+                    </div>
                     <div class="crono mb-8">
                         <div class="crono-fila">
                             <p class="crono-nombre"><span class="text-white" data-i18n="ley_sin">Sin agente de voz</span> <span class="text-brand-orange" data-i18n="ley_cola">El cliente sigue en cola…</span></p>
@@ -1573,12 +1578,9 @@
                         <div class="crono-marcas"><span>0:00</span><span aria-hidden="true">1:00</span><span aria-hidden="true">2:00</span><span>3:00<span class="hidden sm:inline" data-i18n="ley_limite"> · límite legal de media</span></span></div>
                         <p class="text-[10px] uppercase tracking-widest text-gray-500 mt-4" data-i18n="ley_ejemplo">Ejemplo ilustrativo de una llamada</p>
                     </div>
-                    <div class="flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left">
-                        <p data-i18n-html="ley_p" class="text-gray-400 text-sm md:text-base leading-relaxed lg:max-w-2xl">La <strong class="text-white">Ley de Atención al Cliente</strong> exige a las empresas de servicios básicos y a las grandes empresas atender el 95 % de las llamadas, de media, en menos de 3 minutos, y que un bot no sea la única vía. Nuestros <strong class="text-white">agentes telefónicos con IA</strong> contestan al instante, a cualquier hora, y pasan la llamada a una persona cuando el cliente lo pide.</p>
-                        <div class="flex flex-col sm:flex-row items-center gap-5 flex-shrink-0 text-center">
-                            <a href="#contacto" class="inline-flex items-center gap-2 px-7 py-4 bg-brand-orange text-white font-bold text-xs tracking-widest uppercase rounded-3xl hover:bg-brand-orange/80 transition-colors whitespace-nowrap"><span data-i18n="ley_cta">ADAPTAR MI NEGOCIO</span></a>
-                            <a href="pages/ley-atencion-al-cliente.html" data-i18n="ley_link" class="text-xs font-bold uppercase tracking-widest text-white underline hover:text-brand-orange">¿Me afecta? Leer la guía</a>
-                        </div>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-5 text-center">
+                        <a href="#contacto" class="inline-flex items-center gap-2 px-7 py-4 bg-brand-orange text-white font-bold text-xs tracking-widest uppercase rounded-3xl hover:bg-brand-orange/80 transition-colors whitespace-nowrap"><span data-i18n="ley_cta">ADAPTAR MI NEGOCIO</span></a>
+                        <a href="pages/ley-atencion-al-cliente.html" data-i18n="ley_link" class="text-xs font-bold uppercase tracking-widest text-white underline hover:text-brand-orange">¿Me afecta? Leer la guía</a>
                     </div>
                 </div>
             </section>

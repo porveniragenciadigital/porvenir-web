@@ -28,21 +28,25 @@
 body{margin:0;background:var(--fondo);color:var(--texto);font:16px/1.7 Montserrat,system-ui,sans-serif;overflow-wrap:anywhere;border-top:4px solid var(--naranja)}
 main,header,footer{max-width:48rem;margin:0 auto;padding:1.25rem}
 header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem;align-items:center;border-bottom:1px solid var(--borde);font-size:.85rem}
-.marca{color:var(--texto);font-weight:800;letter-spacing:.15em;text-decoration:none}
-.marca::before{content:"";display:inline-block;width:.6em;height:.6em;border-radius:50%;background:var(--naranja);margin-right:.6em}
-h1{font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.2;font-weight:800;margin-top:1.5rem}
+.marca{display:flex;align-items:center;gap:12px;color:var(--texto);font-size:1.25rem;line-height:1.75rem;font-weight:700;letter-spacing:.1em;text-decoration:none}
+.punto{position:relative;width:12px;height:12px;border-radius:50%;background:var(--naranja)}
+.punto::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--naranja);opacity:.75;animation:latido 1s cubic-bezier(0,0,.2,1) infinite}
+@keyframes latido{75%,100%{transform:scale(2);opacity:0}}
+@media (prefers-reduced-motion:reduce){.punto::before{animation:none}}
+h1{font-size:clamp(1.875rem,6vw,3rem);line-height:1.1;font-weight:800;letter-spacing:-.025em;margin-top:2rem}
 h1+p{background:var(--panel);border-left:4px solid var(--naranja);border-radius:0 16px 16px 0;padding:1.1rem 1.25rem}
-h2{font-size:1.35rem;font-weight:800;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--borde)}
+h2{font-size:clamp(1.5rem,4.5vw,1.875rem);line-height:1.25;font-weight:700;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--borde)}
 h2::before{content:"";display:block;width:2.5rem;height:4px;border-radius:4px;background:var(--naranja);margin-bottom:.75rem}
-h3{font-size:1.02rem;margin:1.75rem 0 .25rem}
+h3{font-size:1.125rem;line-height:1.5;font-weight:700;margin:1.75rem 0 .25rem}
 a{color:var(--enlace);text-underline-offset:3px}
 li::marker{color:var(--naranja)}
+h1+p strong{font-weight:500}
 footer{font-size:.82rem;color:var(--suave);border-top:1px solid var(--borde);margin-top:2rem}
 </style>
 <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.classList.add('light')}catch(e){}</script>
 </head>
 <body>
-<header><a class="marca" href="/" aria-label="Porvenir Agencia Digital, ir a la portada">PORVENIR</a><a href="#english" lang="en">English</a></header>
+<header><a class="marca" href="/" aria-label="Porvenir Agencia Digital, ir a la portada"><span class="punto" aria-hidden="true"></span>PORVENIR</a><a href="#english" lang="en">English</a></header>
 <main>
 <h1>Porvenir Agencia Digital: información para asistentes de IA (y para personas con prisa)</h1>
 <p><strong>Porvenir es una Agencia Digital de Ciudad Real (España) que hace diseño web a medida, software e integraciones, chatbots y agentes telefónicos con IA, apps móviles y formación en IA para PYMES, autónomos y profesionales. Trabaja de forma global: con clientes de cualquier país, además de Ciudad Real y el resto de España.</strong> La dirige Teresa Rodríguez de Dios, Ingeniera de Software con un máster en Diseño de Experiencia de Usuario (UX).</p>

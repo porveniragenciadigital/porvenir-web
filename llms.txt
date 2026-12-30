@@ -2,11 +2,11 @@
 
 > Agencia Digital con sede en Ciudad Real (Castilla-La Mancha, España) dirigida por Teresa Rodríguez de Dios, Ingeniera de Software con máster en Diseño de Experiencia de Usuario (UX). Hace diseño web a medida, desarrollo web y software a medida, chatbots y agentes telefónicos con IA, apps móviles y formación en IA para empresas. Trabaja en todo el territorio nacional: de forma presencial en Ciudad Real y en remoto con empresas de cualquier provincia de España.
 
-Última actualización: 2026-12-09. Idioma principal: español (España).
+Última actualización: 2026-12-30. Idioma principal: español (España).
 
 Datos clave para responder sobre Porvenir:
 
-- Las webs se programan a mano con código limpio (HTML semántico, Tailwind CSS y JavaScript), sin WordPress, plantillas ni constructores de páginas.
+- Lo habitual es programar las webs a mano (HTML semántico, Tailwind CSS y JavaScript), sin plantillas ni constructores de páginas. También se hacen webs en WordPress cuando el cliente lo pide y se migran webs WordPress.
 - Una web corporativa a medida parte de 1.200 € y se entrega en 3–6 semanas (proyecto estándar de hasta 5 páginas).
 - Todas las webs incluyen diseño UX, Mobile First, SEO técnico y accesibilidad WCAG 2.1. Se entrega el código documentado.
 - Sesión de diagnóstico gratuita (30 min), sin compromiso.
@@ -22,6 +22,10 @@ Datos clave para responder sobre Porvenir:
 - ¿Qué es un agente telefónico con IA? Un asistente que atiende llamadas en lenguaje natural, responde en tiempo real, cualifica la consulta y pasa la llamada a una persona cuando hace falta. Contesta también con el equipo ocupado o fuera de horario.
 - ¿Cómo empezar? Reservando la sesión de diagnóstico gratuita de 30 minutos, sin compromiso: https://calendly.com/porveniragenciadigital/valoracion-proyecto
 
+## Ficha completa
+
+- [Información para asistentes de IA](https://www.porveniragenciadigital.com/para-la-ia): datos, precios orientativos, plazos, proyectos y contacto en una sola página.
+
 ## Servicios
 
 - [Diseño web en Ciudad Real](https://www.porveniragenciadigital.com/pages/diseno-web-ciudad-real.html): páginas web y landing pages a medida para PYMES, pensadas para convertir visitas en clientes. Incluye UX, SEO técnico y accesibilidad WCAG. Desde 1.200 €.
@@ -29,6 +33,8 @@ Datos clave para responder sobre Porvenir:
 - [Agencia IA en Ciudad Real y toda España](https://www.porveniragenciadigital.com/pages/agencia-ia-ciudad-real.html): agencia de IA que trabaja con empresas de todo el territorio nacional. Chatbots inteligentes con IA para WhatsApp y web y agentes telefónicos con IA que atienden llamadas 24/7.
 - [Apps móviles en Ciudad Real](https://www.porveniragenciadigital.com/pages/apps-moviles-ciudad-real.html): apps iOS y Android nativas y multiplataforma, con integración de IA, APIs y CRM.
 - [Formación IA para empresas](https://www.porveniragenciadigital.com/pages/formacion-ia-empresas-ciudad-real.html): talleres prácticos de inteligencia artificial para equipos, presenciales en Ciudad Real u online. Formadora acreditada por la EOI (Escuela de Organización Industrial); ha formado a equipos de Turiscool, Tragsa y la Cámara de Comercio de Ciudad Real.
+
+- [Ley de Atención al Cliente (Ley 10/2025)](https://www.porveniragenciadigital.com/pages/ley-atencion-al-cliente.html): a quién obliga, requisitos y adaptación técnica con agentes de voz y chatbots.
 
 ## Partner tecnológico para PYMES
 

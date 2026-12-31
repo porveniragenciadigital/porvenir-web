@@ -1040,7 +1040,7 @@
         /* Calculadoras: cada tarjeta enseña los huecos que dejan las llamadas perdidas */
         .escena { display: flex; flex-direction: column; border: 1px solid rgba(255,255,255,.09); border-radius: 28px; overflow: hidden; background: rgba(255,255,255,.03); transition: transform .35s ease, border-color .35s ease; }
         .escena:hover, .escena:focus-visible { transform: translateY(-6px); border-color: rgba(255,122,72,.6); }
-        .escena-dibujo { height: 238px; padding: 22px 22px 0; background: radial-gradient(circle at 1px 1px, rgba(255,255,255,.08) 1px, transparent 0) 0 0 / 18px 18px; }
+        .escena-dibujo { height: 238px; padding: 22px 22px 0; }
         .agenda { display: flex; flex-direction: column; gap: 8px; height: 216px; }
         .cita { flex: 1; min-height: 0; display: flex; align-items: center; gap: 12px; font-size: 11px; color: #9ca3af; font-variant-numeric: tabular-nums; }
         .cita i { flex: 1; height: 100%; border-radius: 10px; background: rgba(120,160,255,.22); border-left: 3px solid #7aa2ff; }
@@ -1054,7 +1054,6 @@
         body.light .crono, body.light .escena { background: #ffffff; border-color: #e2e8f0; }
         body.light .crono-pista { background: #eef1f6; }
         body.light .crono-marcas { color: #6b7280; border-color: #d1d9e6; }
-        body.light .escena-dibujo { background-image: radial-gradient(circle at 1px 1px, rgba(5,16,36,.09) 1px, transparent 0); }
         @media (prefers-reduced-motion: reduce) { .crono-cola, .crono-ia::after, .hueco { animation: none !important; } .escena { transition: none; } }
         /* ── Fondo continuo y secciones como capas flotantes ── */
         #fondo { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
@@ -1089,8 +1088,8 @@
         body.light .crono-pista { background: #e6eef6; }
         body.light .crono-cola { background: linear-gradient(90deg, #c4ccd8, #ff7a48 65%, #ef4444); }
         body.light .crono-ia, body.light .crono-ia::after { background: #0593a2; }
-        body.light .escena-dibujo { background: radial-gradient(circle at 1px 1px, rgba(16,55,120,.1) 1px, transparent 0) 0 0 / 18px 18px, linear-gradient(145deg, #eaf1fc, #e6f6f8); }
-        body.light .escena:nth-of-type(2) .escena-dibujo { background: radial-gradient(circle at 1px 1px, rgba(5,147,162,.14) 1px, transparent 0) 0 0 / 18px 18px, linear-gradient(145deg, #e6f6f8, #fff1ea); }
+        body.light .escena-dibujo { background: linear-gradient(145deg, #eaf1fc, #e6f6f8); }
+        body.light .escena:nth-of-type(2) .escena-dibujo { background: linear-gradient(145deg, #e6f6f8, #fff1ea); }
         body.light .cita { color: #4b5563; }
         body.light .cita i { background: #fff; border-left-color: #103778; box-shadow: 0 4px 12px -6px rgba(16,55,120,.35); }
         body.light .mesa { background: #fff; border-color: #103778; box-shadow: 0 6px 14px -7px rgba(16,55,120,.4); }
